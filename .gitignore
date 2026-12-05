@@ -8,6 +8,7 @@ skill-creator/
 
 # Large product upload media (uploaded directly to Shopify Admin)
 New Products/
+banner/
 
 # OS & logs
 .DS_Store

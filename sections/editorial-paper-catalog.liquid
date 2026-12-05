@@ -1,0 +1,108 @@
+{%- liquid
+  assign catalog_collection = collections[section.settings.collection]
+  if catalog_collection == blank
+    assign catalog_collection = collections.all
+  endif
+  assign product_limit = section.settings.products_to_show | default: 50
+-%}
+
+<section class="tbc-paper-catalog" id="PaperCatalog-{{ section.id }}">
+  <div class="tbc-paper-catalog__inner">
+    <header class="tbc-paper-catalog__header">
+      {%- if section.settings.heading != blank -%}
+        <h1 class="tbc-paper-catalog__heading">{{ section.settings.heading | escape }}</h1>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p class="tbc-paper-catalog__subheading">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+    </header>
+
+    {%- if catalog_collection != blank and catalog_collection.products.size > 0 -%}
+      <ul class="tbc-paper-catalog__grid" role="list">
+        {%- for product in catalog_collection.products limit: product_limit -%}
+          <li class="tbc-paper-card">
+            <a href="{{ product.url }}" class="tbc-paper-card__link">
+              <div class="tbc-paper-card__meta">
+                <h2 class="tbc-paper-card__title">{{ product.title | escape }}</h2>
+                <p class="tbc-paper-card__type">
+                  {{ product.type | default: 'Stationery' | escape }}
+                </p>
+                <p class="tbc-paper-card__price tbc-numeral">
+                  {%- if product.available == false -%}
+                    Sold out
+                  {%- else -%}
+                    {{ product.price | money }}
+                  {%- endif -%}
+                </p>
+              </div>
+
+              <div class="tbc-paper-card__cover">
+                {%- if product.featured_media != blank -%}
+                  {{
+                    product.featured_media
+                    | image_url: width: 900
+                    | image_tag:
+                      class: 'tbc-paper-card__img',
+                      widths: '240, 360, 540, 720, 900',
+                      sizes: '(min-width: 990px) 20vw, (min-width: 750px) 33vw, 50vw',
+                      loading: 'eager',
+                      alt: product.featured_media.alt | default: product.title | escape
+                  }}
+                {%- else -%}
+                  {{ 'product-apparel-1' | placeholder_svg_tag: 'tbc-paper-card__img placeholder-svg' }}
+                {%- endif -%}
+              </div>
+
+              {%- if product.description != blank -%}
+                <p class="tbc-paper-card__desc">
+                  {{ product.description | strip_html | truncatewords: 12 }}
+                </p>
+              {%- endif -%}
+            </a>
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Paper Store Catalog",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "default": "Welcome to The Bookmark & Co.",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "default": "A curated collection of bookmarks, calendars, journals, and totes.",
+      "label": "Subheading"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection (defaults to All products)"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 5,
+      "max": 50,
+      "step": 5,
+      "default": 50,
+      "label": "Maximum products to show"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Paper Store Catalog"
+    }
+  ]
+}
+{% endschema %}

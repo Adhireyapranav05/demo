@@ -1117,6 +1117,300 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
   }
 }
 
+/* ==========================================================================
+   Full-Size Smooth 4-Banner Hero Slider
+   ========================================================================== */
+
+.tbc-hero-slider-section {
+  width: 100%;
+  background-color: var(--tbc-white);
+  border-bottom: 1px solid var(--tbc-mist-grey);
+}
+
+.tbc-hero-slider {
+  display: block;
+  width: 100%;
+}
+
+.tbc-hero-slider__viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--tbc-paper-grey);
+}
+
+.tbc-hero-slider__track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.75s var(--tbc-ease-out);
+  will-change: transform;
+}
+
+.tbc-hero-slider__slide {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.tbc-hero-slider__link {
+  display: block;
+  width: 100%;
+}
+
+.tbc-hero-slider__img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tbc-hero-slider__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 4.4rem;
+  height: 4.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--tbc-black);
+  border: 1px solid var(--tbc-black);
+  cursor: pointer;
+  transition: background-color 0.2s var(--tbc-ease-out), color 0.2s var(--tbc-ease-out);
+}
+
+.tbc-hero-slider__arrow:hover {
+  background-color: var(--tbc-yellow);
+}
+
+.tbc-hero-slider__arrow--prev {
+  left: 1.6rem;
+}
+
+.tbc-hero-slider__arrow--next {
+  right: 1.6rem;
+}
+
+.tbc-hero-slider__dots {
+  position: absolute;
+  left: 50%;
+  bottom: 1.4rem;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.5rem 0.9rem;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--tbc-black);
+}
+
+.tbc-hero-slider__dot {
+  width: 0.9rem;
+  height: 0.9rem;
+  padding: 0;
+  border: 1px solid var(--tbc-black);
+  background-color: var(--tbc-white);
+  cursor: pointer;
+  transition: background-color 0.2s var(--tbc-ease-out), transform 0.2s var(--tbc-ease-out);
+}
+
+.tbc-hero-slider__dot.is-active {
+  background-color: var(--tbc-yellow);
+  transform: scale(1.15);
+}
+
+.tbc-hero__card--below {
+  margin: 2.4rem auto;
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-hero-slider__arrow {
+    display: none;
+  }
+
+  .tbc-hero-slider__dots {
+    bottom: 0.8rem;
+    gap: 0.6rem;
+    padding: 0.35rem 0.7rem;
+  }
+}
+
+/* ==========================================================================
+   Paper Store All-Products Catalog Section (Above Promo Split)
+   ========================================================================== */
+
+.tbc-paper-catalog {
+  background-color: var(--tbc-white);
+  color: var(--tbc-black);
+  padding: clamp(3.6rem, 5vw, 5.6rem) 2rem clamp(2.8rem, 4vw, 4.4rem);
+}
+
+.tbc-paper-catalog__inner {
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.tbc-paper-catalog__header {
+  max-width: 58rem;
+  margin-bottom: clamp(2.8rem, 4vw, 4rem);
+}
+
+.tbc-paper-catalog__heading {
+  margin: 0;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(2.4rem, 2.8vw, 3.3rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--tbc-black);
+}
+
+.tbc-paper-catalog__subheading {
+  margin: 0.6rem 0 0;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(1.9rem, 2.2vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--tbc-black);
+}
+
+.tbc-paper-catalog__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 3.6rem 2.4rem;
+}
+
+.tbc-paper-card {
+  display: flex;
+}
+
+.tbc-paper-card__link {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.tbc-paper-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-bottom: 1.1rem;
+  min-height: 7.8rem;
+}
+
+.tbc-paper-card__title {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--tbc-black);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tbc-paper-card__link:hover .tbc-paper-card__title {
+  text-decoration: underline;
+  text-decoration-color: var(--tbc-yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+.tbc-paper-card__type {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: var(--tbc-ink-muted);
+}
+
+.tbc-paper-card__price {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--tbc-ink-muted);
+}
+
+.tbc-paper-card__cover {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-mist-grey);
+  box-shadow: 0 6px 18px rgba(36, 36, 36, 0.08);
+  padding: 0.8rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.25s var(--tbc-ease-out), transform 0.35s var(--tbc-ease-out), box-shadow 0.35s var(--tbc-ease-out);
+}
+
+.tbc-paper-card__link:hover .tbc-paper-card__cover {
+  border-color: var(--tbc-black);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(36, 36, 36, 0.12);
+}
+
+.tbc-paper-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.tbc-paper-card__desc {
+  margin: 1.1rem 0 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.25rem;
+  line-height: 1.45;
+  color: var(--tbc-ink-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 989px) {
+  .tbc-paper-catalog__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.8rem 2rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-paper-catalog {
+    padding: 2.8rem 1.4rem 2rem;
+  }
+
+  .tbc-paper-catalog__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.4rem 1.4rem;
+  }
+
+  .tbc-paper-card__meta {
+    min-height: 7.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tbc-hero-slider__track,
+  .tbc-hero-slider__arrow,
+  .tbc-hero-slider__dot,
+  .tbc-paper-card__cover {
+    transition: none;
+  }
+}
+
 main[data-template="collection"] .collection-card-wrapper .card__media .media > img,
 main[data-template="list-collections"] .collection-card-wrapper .card__media .media > img {
   object-fit: cover;

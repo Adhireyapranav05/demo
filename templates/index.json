@@ -11,11 +11,55 @@
   "sections": {
     "editorial_hero": {
       "type": "editorial-hero",
+      "blocks": {
+        "slide_1": {
+          "type": "banner_slide",
+          "settings": {
+            "alt_text": "Let's Talk Journal — Main thoughts, side quests, midnight overthinking",
+            "link": "shopify://collections/new-release"
+          }
+        },
+        "slide_2": {
+          "type": "banner_slide",
+          "settings": {
+            "alt_text": "Nimbu Mirchi Book — Too Good to Jinx",
+            "link": "shopify://collections/new-release"
+          }
+        },
+        "slide_3": {
+          "type": "banner_slide",
+          "settings": {
+            "alt_text": "Starry Night Desk Frame — Art That Fits Right In",
+            "link": "shopify://collections/bookmarks-1"
+          }
+        },
+        "slide_4": {
+          "type": "banner_slide",
+          "settings": {
+            "alt_text": "Nimbu Mirchi Notebook — Too Good to Jinx",
+            "link": "shopify://collections/new-release"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3",
+        "slide_4"
+      ],
       "settings": {
-        "heading": "Desk Pieces Worth Keeping",
-        "subheading": "New 2027 Van Gogh calendars, journals, and brass bookmarks",
-        "cta_label": "Shop Now",
-        "cta_link": "shopify://collections/new-release"
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "show_text_box": false
+      }
+    },
+    "editorial_paper_catalog": {
+      "type": "editorial-paper-catalog",
+      "settings": {
+        "heading": "Welcome to The Bookmark & Co.",
+        "subheading": "A curated collection of bookmarks, calendars, journals & totes.",
+        "collection": "all",
+        "products_to_show": 50
       }
     },
     "editorial_promo_split": {
@@ -91,6 +135,7 @@
   },
   "order": [
     "editorial_hero",
+    "editorial_paper_catalog",
     "editorial_promo_split",
     "editorial_category_trio"
   ]
