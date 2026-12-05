@@ -1,0 +1,129 @@
+<section class="tbc-promo-split" id="EditorialPromoSplit-{{ section.id }}">
+  <div class="tbc-promo-split__inner">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign fallback_name = 'tbc-promo-calendar.jpg'
+        if forloop.index == 2
+          assign fallback_name = 'tbc-promo-journal.jpg'
+        endif
+      -%}
+      <a
+        href="{{ block.settings.link | default: '/collections/new-release' }}"
+        class="tbc-promo-tile"
+        style="--tbc-tile-bg: {{ block.settings.bg_color | default: '#FED801' }}; --tbc-tile-fg: {{ block.settings.text_color | default: '#242424' }};"
+        {{ block.shopify_attributes }}
+      >
+        <div class="tbc-promo-tile__header">
+          {%- if block.settings.title != blank -%}
+            <h2 class="tbc-promo-tile__title">{{ block.settings.title | escape }}</h2>
+          {%- endif -%}
+          {%- if block.settings.subtitle != blank -%}
+            <p class="tbc-promo-tile__subtitle">{{ block.settings.subtitle | escape }}</p>
+          {%- endif -%}
+          {%- if block.settings.link_label != blank -%}
+            <span class="tbc-promo-tile__cta">{{ block.settings.link_label | escape }}</span>
+          {%- endif -%}
+        </div>
+
+        <div class="tbc-promo-tile__media">
+          <div class="tbc-promo-tile__img-wrap">
+            {%- render 'editorial-card-media',
+              image: block.settings.image,
+              fallback_asset: fallback_name,
+              alt: block.settings.title,
+              class: 'tbc-promo-tile__img',
+              sizes: '(min-width: 750px) 50vw, 100vw',
+              eager: true
+            -%}
+          </div>
+        </div>
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial Promo Split",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "type": "promo_tile",
+      "name": "Promo tile",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Product photo"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "default": "#FED801",
+          "label": "Tile background color"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "default": "#242424",
+          "label": "Tile text color"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "default": "VAN GOGH 2027",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "default": "Desk calendar & museum art prints",
+          "label": "Subtitle"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "default": "Shop Now",
+          "label": "Link label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link destination"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial Promo Split",
+      "blocks": [
+        {
+          "type": "promo_tile",
+          "settings": {
+            "bg_color": "#FED801",
+            "text_color": "#242424",
+            "title": "VAN GOGH 2027",
+            "subtitle": "Desk calendar & museum art prints",
+            "link_label": "Shop Now",
+            "link": "/products/van-gogh-calendar-2027"
+          }
+        },
+        {
+          "type": "promo_tile",
+          "settings": {
+            "bg_color": "#E9D6D2",
+            "text_color": "#242424",
+            "title": "LET'S TALK JOURNAL",
+            "subtitle": "Textured A5 covers for daily thoughts",
+            "link_label": "Shop Now",
+            "link": "/collections/new-release"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

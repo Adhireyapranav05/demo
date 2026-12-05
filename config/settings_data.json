@@ -169,13 +169,13 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "background": "#faf9f6",
+          "background": "#ffffff",
           "background_gradient": "",
-          "text": "#1f2937",
-          "button": "#121212",
+          "text": "#242424",
+          "button": "#242424",
           "button_label": "#ffffff",
-          "secondary_button_label": "#121212",
-          "shadow": "#121212"
+          "secondary_button_label": "#242424",
+          "shadow": "#242424"
         }
       },
       "scheme-2": {

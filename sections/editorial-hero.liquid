@@ -1,0 +1,74 @@
+<section class="tbc-hero" id="EditorialHero-{{ section.id }}">
+  <div class="tbc-hero__media">
+    {%- render 'editorial-card-media',
+      image: section.settings.image,
+      fallback_asset: 'tbc-hero-flatlay.jpg',
+      alt: section.settings.heading,
+      class: 'tbc-hero__img',
+      sizes: '100vw',
+      eager: true
+    -%}
+
+    <div class="tbc-hero__card">
+      {%- if section.settings.heading != blank -%}
+        <h1 class="tbc-hero__title">{{ section.settings.heading | escape }}</h1>
+      {%- endif -%}
+
+      {%- if section.settings.subheading != blank -%}
+        <p class="tbc-hero__subtitle">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.cta_label != blank -%}
+        <a
+          href="{{ section.settings.cta_link | default: '/collections/new-release' }}"
+          class="tbc-hero__cta"
+        >
+          {{ section.settings.cta_label | escape }}
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial Hero",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Hero flat-lay image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "default": "Desk Pieces Worth Keeping",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "default": "New 2027 Van Gogh calendars, journals & brass bookmarks",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "default": "Shop Now",
+      "label": "Link label"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Link destination"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial Hero"
+    }
+  ]
+}
+{% endschema %}

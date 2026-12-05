@@ -13,25 +13,26 @@
   "sections": {
     "announcement-bar": {
       "type": "announcement-bar",
+      "disabled": true,
       "blocks": {
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "🎉 𝟻% 𝙾𝙵𝙵 𝚘𝚗 𝚊𝚕𝚕 𝚘𝚛𝚍𝚎𝚛𝚜 𝚊𝚋𝚘𝚟𝚎 ₹𝟺𝟿𝟿",
+            "text": "🎉 5% OFF on all orders above ₹499",
             "link": ""
           }
         },
         "announcement_TptVQJ": {
           "type": "announcement",
           "settings": {
-            "text": "𝙵𝚛𝚎𝚎 𝚂𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝙰𝚌𝚛𝚘𝚜𝚜 𝙸𝚗𝚍𝚒𝚊",
+            "text": "Free Shipping Across India",
             "link": ""
           }
         },
         "announcement_TC3CBp": {
           "type": "announcement",
           "settings": {
-            "text": "🌍 𝙸𝚗𝚝𝚎𝚛𝚗𝚊𝚝𝚒𝚘𝚗𝚊𝚕 𝚂𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝙰𝚟𝚊𝚒𝚕𝚊𝚋𝚕𝚎 | 𝙼𝚊𝚒𝚕 𝚞𝚜 𝚝𝚘 𝚙𝚕𝚊𝚌𝚎 𝚢𝚘𝚞𝚛 𝚘𝚛𝚍𝚎𝚛",
+            "text": "International Shipping Available | Mail us to place your order",
             "link": ""
           }
         }
@@ -40,9 +41,6 @@
         "announcement-bar-0",
         "announcement_TptVQJ",
         "announcement_TC3CBp"
-      ],
-      "custom_css": [
-        "/* Hide ONLY announcement bar arrows */.announcement-bar-slider .slider-button--prev,.announcement-bar-slider .slider-button--next {display: none !important;}"
       ],
       "settings": {
         "auto_rotate": true,
@@ -63,13 +61,14 @@
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "on-scroll-up",
         "show_line_separator": false,
-        "color_scheme": "scheme-4029af09-f5b2-4826-be0c-9b0fe82333b1",
+        "editorial_boxed_nav": true,
+        "color_scheme": "scheme-1",
         "menu_color_scheme": "scheme-1",
-        "enable_country_selector": true,
-        "enable_language_selector": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
         "margin_bottom": 0,
-        "padding_top": 12,
-        "padding_bottom": 12
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },

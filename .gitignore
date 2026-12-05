@@ -1,6 +1,7 @@
 # Design tooling & working artifacts
 impeccable-main/
 .impeccable/
+.gemini/
 
 # Large product upload media (uploaded directly to Shopify Admin)
 New Products/

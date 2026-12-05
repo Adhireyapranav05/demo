@@ -1,0 +1,43 @@
+{% doc %}
+  Renders a theme-editor image picker or falls back to a bundled theme asset image.
+
+  @param {object} [image] - Shopify image object from a section or block setting.
+  @param {string} [fallback_asset] - Filename inside assets/ used when no image is selected.
+  @param {string} [alt] - Accessible alt text.
+  @param {string} [class] - CSS class applied to the img element.
+  @param {string} [sizes] - Responsive sizes attribute.
+  @param {boolean} [eager] - True for above-the-fold hero imagery.
+{% enddoc %}
+
+{%- liquid
+  assign img_alt = alt | default: image.alt | default: shop.name | escape
+  assign img_loading = 'lazy'
+  assign img_fetchpriority = 'auto'
+  if eager
+    assign img_loading = 'eager'
+    assign img_fetchpriority = 'high'
+  endif
+-%}
+
+{%- if image != blank -%}
+  {{
+    image
+    | image_url: width: 1800
+    | image_tag:
+      class: class,
+      widths: '375, 550, 750, 1100, 1500, 1800',
+      sizes: sizes | default: '100vw',
+      loading: img_loading,
+      fetchpriority: img_fetchpriority,
+      alt: img_alt
+  }}
+{%- elsif fallback_asset != blank -%}
+  <img
+    src="{{ fallback_asset | asset_url }}"
+    alt="{{ img_alt }}"
+    class="{{ class }}"
+    loading="{{ img_loading }}"
+    fetchpriority="{{ img_fetchpriority }}"
+    decoding="{% if eager %}sync{% else %}async{% endif %}"
+  >
+{%- endif -%}

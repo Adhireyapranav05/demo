@@ -1,0 +1,716 @@
+/* ==========================================================================
+   The Bookmark & Co — Editorial Stationery System
+   Palette: Signature Yellow #FED801, Pure White #FFFFFF, Soft Black #242424,
+   Paper Grey #F5F5F2, Mist Grey #E8E8E5, Natural Paper #DCCFC1, Dusty Sakura #E9D6D2
+   Typography: Special Elite (display) + Karla (body & UI)
+   ========================================================================== */
+
+:root {
+  --tbc-yellow: #FED801;
+  --tbc-white: #FFFFFF;
+  --tbc-black: #242424;
+  --tbc-paper-grey: #F5F5F2;
+  --tbc-mist-grey: #E8E8E5;
+  --tbc-natural-paper: #DCCFC1;
+  --tbc-dusty-sakura: #E9D6D2;
+  --tbc-ink-muted: #52504B;
+  --tbc-font-display: "Special Elite", "Courier New", monospace;
+  --tbc-font-body: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --tbc-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Browser surface details */
+::selection {
+  background-color: var(--tbc-yellow);
+  color: var(--tbc-black);
+}
+
+html {
+  scrollbar-color: var(--tbc-black) var(--tbc-paper-grey);
+  scrollbar-width: thin;
+}
+
+body {
+  background-color: var(--tbc-white);
+  color: var(--tbc-black);
+  font-family: var(--tbc-font-body);
+  letter-spacing: 0.01em;
+  overflow-x: hidden;
+}
+
+body :focus-visible {
+  outline: 2px solid var(--tbc-black);
+  outline-offset: 2px;
+}
+
+.tbc-numeral,
+.cart-count-bubble,
+.price {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Editorial Boxed Header
+   ========================================================================== */
+
+.tbc-header-boxed {
+  background-color: var(--tbc-white);
+  border-top: 1px solid var(--tbc-black);
+  border-bottom: 1px solid var(--tbc-black);
+}
+
+.tbc-header-boxed .header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: stretch;
+  gap: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  min-height: 5.8rem;
+}
+
+.tbc-header-boxed .header__heading,
+.tbc-header-boxed .header__heading-link {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 1.2rem 2rem 1.2rem 0;
+  text-decoration: none;
+}
+
+.tbc-header-boxed .header__heading-link .h2 {
+  font-family: var(--tbc-font-display);
+  font-size: clamp(1.5rem, 1.8vw, 2rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tbc-black);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.tbc-header-boxed .header__inline-menu {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  margin: 0;
+}
+
+.tbc-header-boxed .list-menu--inline {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  height: 100%;
+}
+
+.tbc-header-boxed .list-menu--inline > li {
+  display: flex;
+  align-items: stretch;
+  border-left: 1px solid var(--tbc-black);
+}
+
+.tbc-header-boxed .list-menu--inline > li:last-child {
+  border-right: 1px solid var(--tbc-black);
+}
+
+.tbc-header-boxed .header__menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(1.6rem, 2.5vw, 3.4rem);
+  font-family: var(--tbc-font-body);
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--tbc-black);
+  text-decoration: none;
+  position: relative;
+  transition: background-color 0.25s var(--tbc-ease-out);
+  white-space: nowrap;
+}
+
+.tbc-header-boxed .header__menu-item:hover {
+  background-color: var(--tbc-paper-grey);
+}
+
+.tbc-header-boxed .header__menu-item span {
+  text-decoration: none;
+}
+
+.tbc-header-boxed .header__active-menu-item {
+  text-decoration: none;
+  color: var(--tbc-black);
+  font-weight: 600;
+  box-shadow: inset 0 -3px 0 var(--tbc-yellow);
+  padding-bottom: 0.25rem;
+}
+
+.tbc-header-boxed .header__icons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  padding: 0 0 0 1.6rem;
+}
+
+.tbc-header-boxed .header__icon {
+  color: var(--tbc-black);
+}
+
+.tbc-header-boxed .cart-count-bubble {
+  background-color: var(--tbc-yellow);
+  color: var(--tbc-black);
+  font-family: var(--tbc-font-body);
+  font-weight: 700;
+  border: 1px solid var(--tbc-black);
+}
+
+@media screen and (max-width: 989px) {
+  .tbc-header-boxed .header {
+    grid-template-columns: 4.4rem 1fr auto;
+    padding-left: 1.4rem;
+    padding-right: 1.4rem;
+    min-height: 5.4rem;
+  }
+
+  .tbc-header-boxed .header__inline-menu {
+    display: none;
+  }
+
+  .tbc-header-boxed .header__heading,
+  .tbc-header-boxed .header__heading-link {
+    justify-content: center;
+    padding: 0.8rem 0.6rem;
+  }
+
+  .tbc-header-boxed .header__heading-link .h2 {
+    font-size: clamp(1.35rem, 3.8vw, 1.75rem);
+    letter-spacing: 0.04em;
+  }
+
+  .tbc-header-boxed .header__icons {
+    padding-left: 0;
+    gap: 0.2rem;
+  }
+}
+
+/* ==========================================================================
+   Hero Banner with Centered White Architectural Card
+   ========================================================================== */
+
+.tbc-hero {
+  position: relative;
+  width: 100%;
+  background-color: var(--tbc-paper-grey);
+  overflow: hidden;
+  border-bottom: 1px solid var(--tbc-mist-grey);
+}
+
+.tbc-hero__media {
+  position: relative;
+  width: 100%;
+  min-height: clamp(36rem, 56vh, 56rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4.8rem 2rem;
+}
+
+.tbc-hero__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@keyframes tbc-card-settle {
+  from {
+    opacity: 0.9;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tbc-hero__card {
+  position: relative;
+  z-index: 2;
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-black);
+  padding: clamp(2.4rem, 4vw, 4.2rem) clamp(2.4rem, 5vw, 5.4rem);
+  max-width: min(90vw, 50rem);
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(36, 36, 36, 0.1);
+  animation: tbc-card-settle 0.45s var(--tbc-ease-out) both;
+}
+
+.tbc-hero__title {
+  margin: 0;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(2.4rem, 3.4vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  color: var(--tbc-black);
+  text-wrap: balance;
+}
+
+.tbc-hero__subtitle {
+  margin: 1.1rem auto 0;
+  font-family: var(--tbc-font-body);
+  font-size: clamp(1.45rem, 1.35vw, 1.65rem);
+  line-height: 1.5;
+  color: var(--tbc-ink-muted);
+  max-width: 38ch;
+}
+
+.tbc-hero__cta {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.65rem 1.4rem;
+  font-family: var(--tbc-font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  color: var(--tbc-black);
+  text-decoration: none;
+  border-bottom: 2px solid var(--tbc-black);
+  background-color: transparent;
+  transition: background-color 0.25s var(--tbc-ease-out), transform 0.25s var(--tbc-ease-out);
+}
+
+.tbc-hero__cta:hover {
+  background-color: var(--tbc-yellow);
+  transform: translateY(-1px);
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-hero__media {
+    min-height: 46rem;
+    padding: 6.4rem 1.8rem;
+  }
+
+  .tbc-hero__card {
+    padding: 2rem 1.8rem;
+    max-width: 31rem;
+  }
+}
+
+/* ==========================================================================
+   2-Up Color-Blocked Promo Split
+   ========================================================================== */
+
+.tbc-promo-split {
+  background-color: var(--tbc-white);
+  padding: 2.2rem 2rem 0;
+}
+
+.tbc-promo-split__inner {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.2rem;
+}
+
+.tbc-promo-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--tbc-tile-bg, var(--tbc-yellow));
+  color: var(--tbc-tile-fg, var(--tbc-black));
+  text-decoration: none;
+  overflow: hidden;
+  border: 1px solid rgba(36, 36, 36, 0.12);
+}
+
+.tbc-promo-tile__header {
+  padding: clamp(2.8rem, 4vw, 4.4rem) 2.4rem 2.4rem;
+  text-align: center;
+}
+
+.tbc-promo-tile__title {
+  margin: 0;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(2.2rem, 2.7vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  color: inherit;
+  text-wrap: balance;
+}
+
+.tbc-promo-tile__subtitle {
+  margin: 0.9rem auto 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.55rem;
+  line-height: 1.45;
+  color: inherit;
+  opacity: 0.85;
+  max-width: 34ch;
+}
+
+.tbc-promo-tile__cta {
+  display: inline-block;
+  margin-top: 1.6rem;
+  padding-bottom: 0.25rem;
+  font-family: var(--tbc-font-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1.5px solid currentColor;
+  transition: opacity 0.25s var(--tbc-ease-out), letter-spacing 0.25s var(--tbc-ease-out);
+}
+
+.tbc-promo-tile:hover .tbc-promo-tile__cta {
+  letter-spacing: 0.07em;
+}
+
+.tbc-promo-tile__media {
+  position: relative;
+  width: 100%;
+  padding: 0 clamp(2.2rem, 3.4vw, 4rem) clamp(2.2rem, 3.4vw, 4rem);
+}
+
+.tbc-promo-tile__img-wrap {
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  overflow: hidden;
+  border: 1px solid rgba(36, 36, 36, 0.08);
+}
+
+.tbc-promo-tile__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s var(--tbc-ease-out);
+}
+
+.tbc-promo-tile:hover .tbc-promo-tile__img {
+  transform: scale(1.03);
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-promo-split {
+    padding: 1.6rem 1.4rem 0;
+  }
+
+  .tbc-promo-split__inner {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .tbc-promo-tile__header {
+    padding: 2.6rem 2rem 2rem;
+  }
+}
+
+/* ==========================================================================
+   3-Up Pastel / Paper-Framed Category Showcase
+   ========================================================================== */
+
+.tbc-category-trio {
+  background-color: var(--tbc-white);
+  padding: 2.8rem 2rem 6.4rem;
+}
+
+.tbc-category-trio__inner {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.4rem;
+}
+
+.tbc-category-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--tbc-black);
+}
+
+.tbc-category-card__frame {
+  background-color: var(--tbc-frame-bg, var(--tbc-paper-grey));
+  aspect-ratio: 1 / 1;
+  padding: clamp(1.8rem, 2.4vw, 2.8rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(36, 36, 36, 0.1);
+}
+
+.tbc-category-card__img-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.tbc-category-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.55s var(--tbc-ease-out);
+}
+
+.tbc-category-card:hover .tbc-category-card__img {
+  transform: scale(1.04);
+}
+
+.tbc-category-card__caption {
+  padding: 2rem 1rem 0.6rem;
+  text-align: center;
+}
+
+.tbc-category-card__label {
+  display: inline-block;
+  margin: 0 auto 1.1rem;
+  font-family: var(--tbc-font-body);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--tbc-black);
+  border-bottom: 1.5px solid var(--tbc-black);
+  padding-bottom: 0.25rem;
+  transition: color 0.25s var(--tbc-ease-out), border-color 0.25s var(--tbc-ease-out);
+}
+
+.tbc-category-card:hover .tbc-category-card__label {
+  color: var(--tbc-black);
+  background-color: var(--tbc-yellow);
+}
+
+.tbc-category-card__title {
+  margin: 0 auto;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(1.75rem, 1.8vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--tbc-black);
+  max-width: 24ch;
+  text-wrap: balance;
+}
+
+@media screen and (max-width: 989px) {
+  .tbc-category-trio__inner {
+    gap: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-category-trio {
+    padding: 2.2rem 1.4rem 4.8rem;
+  }
+
+  .tbc-category-trio__inner {
+    grid-template-columns: 1fr;
+    gap: 2.8rem;
+  }
+}
+
+/* ==========================================================================
+   Graph-Paper Gridded Editorial Footer
+   ========================================================================== */
+
+.tbc-footer {
+  background-color: var(--tbc-white);
+  background-image:
+    linear-gradient(to right, var(--tbc-mist-grey) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--tbc-mist-grey) 1px, transparent 1px);
+  background-size: 24px 24px;
+  border-top: 1px solid var(--tbc-black);
+  padding: clamp(4rem, 6vw, 6.8rem) 2rem 2.8rem;
+  color: var(--tbc-black);
+}
+
+.tbc-footer__card {
+  max-width: 108rem;
+  margin: 0 auto;
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-black);
+  padding: clamp(3rem, 5vw, 5.2rem) clamp(2.4rem, 5vw, 5.6rem);
+}
+
+.tbc-footer__grid {
+  display: grid;
+  grid-template-columns: 0.85fr 0.95fr 1.38fr 1.12fr;
+  gap: 3.6rem 3.2rem;
+}
+
+.tbc-footer__heading {
+  margin: 0 0 1.6rem;
+  font-family: var(--tbc-font-display);
+  font-size: 1.65rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: var(--tbc-black);
+}
+
+.tbc-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.tbc-footer__link,
+.tbc-footer__text {
+  font-family: var(--tbc-font-body);
+  font-size: clamp(1.32rem, 1.15vw, 1.45rem);
+  line-height: 1.6;
+  color: var(--tbc-ink-muted);
+  text-decoration: none;
+  margin: 0;
+}
+
+.tbc-footer__link:hover {
+  color: var(--tbc-black);
+  text-decoration: underline;
+  text-underline-offset: 0.28em;
+}
+
+.tbc-footer__newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.tbc-footer__input {
+  width: 100%;
+  min-height: 4.2rem;
+  padding: 0.9rem 1.2rem;
+  background-color: var(--tbc-paper-grey);
+  border: 1px solid rgba(36, 36, 36, 0.45);
+  color: var(--tbc-black);
+  caret-color: var(--tbc-black);
+  font-family: var(--tbc-font-body);
+  font-size: 1.45rem;
+  transition: border-color 0.2s var(--tbc-ease-out);
+}
+
+.tbc-footer__input:focus {
+  border-color: var(--tbc-black);
+  outline: 2px solid var(--tbc-black);
+  outline-offset: 2px;
+}
+
+.tbc-footer__input::placeholder {
+  color: var(--tbc-ink-muted);
+  opacity: 1;
+}
+
+.tbc-footer__submit {
+  width: 100%;
+  min-height: 4.2rem;
+  padding: 0.9rem 1.6rem;
+  background-color: var(--tbc-yellow);
+  border: 1px solid var(--tbc-black);
+  color: var(--tbc-black);
+  font-family: var(--tbc-font-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.25s var(--tbc-ease-out), transform 0.2s var(--tbc-ease-out);
+}
+
+.tbc-footer__submit:hover {
+  background-color: var(--tbc-black);
+  color: var(--tbc-yellow);
+}
+
+.tbc-footer__status {
+  margin: 0.4rem 0 0;
+  font-size: 1.35rem;
+  line-height: 1.45;
+  color: var(--tbc-black);
+}
+
+.tbc-footer__social {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-top: 1.8rem;
+}
+
+.tbc-footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  color: var(--tbc-black);
+  border: 1px solid transparent;
+  transition: background-color 0.2s var(--tbc-ease-out), border-color 0.2s var(--tbc-ease-out);
+}
+
+.tbc-footer__social-link:hover {
+  background-color: var(--tbc-yellow);
+  border-color: var(--tbc-black);
+}
+
+.tbc-footer__copyright {
+  max-width: 108rem;
+  margin: 2.2rem auto 0;
+  text-align: center;
+  font-family: var(--tbc-font-body);
+  font-size: 1.3rem;
+  color: var(--tbc-black);
+  background-color: rgba(255, 255, 255, 0.88);
+  padding: 0.6rem 1.4rem;
+  width: fit-content;
+}
+
+@media screen and (max-width: 989px) {
+  .tbc-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem 2.4rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-footer {
+    padding: 3.2rem 1.4rem 2.4rem;
+  }
+
+  .tbc-footer__card {
+    padding: 2.8rem 2rem;
+  }
+
+  .tbc-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 2.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tbc-hero__card {
+    animation: none;
+  }
+
+  .tbc-hero__cta,
+  .tbc-promo-tile__img,
+  .tbc-promo-tile__cta,
+  .tbc-category-card__img,
+  .tbc-category-card__label,
+  .tbc-footer__submit,
+  .tbc-footer__social-link,
+  .tbc-header-boxed .header__menu-item {
+    transition: none;
+  }
+
+  .tbc-promo-tile:hover .tbc-promo-tile__img,
+  .tbc-category-card:hover .tbc-category-card__img {
+    transform: none;
+  }
+}

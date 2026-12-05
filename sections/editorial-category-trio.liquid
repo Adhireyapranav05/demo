@@ -1,0 +1,121 @@
+<section class="tbc-category-trio" id="EditorialCategoryTrio-{{ section.id }}">
+  <div class="tbc-category-trio__inner">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign fallback_name = 'tbc-cat-notepads.jpg'
+        if forloop.index == 2
+          assign fallback_name = 'tbc-cat-notebooks.jpg'
+        elsif forloop.index == 3
+          assign fallback_name = 'tbc-cat-frames.jpg'
+        endif
+      -%}
+      <a
+        href="{{ block.settings.link | default: '/collections/all' }}"
+        class="tbc-category-card"
+        style="--tbc-frame-bg: {{ block.settings.frame_color | default: '#F5F5F2' }};"
+        {{ block.shopify_attributes }}
+      >
+        <div class="tbc-category-card__frame">
+          <div class="tbc-category-card__img-wrap">
+            {%- render 'editorial-card-media',
+              image: block.settings.image,
+              fallback_asset: fallback_name,
+              alt: block.settings.label,
+              class: 'tbc-category-card__img',
+              sizes: '(min-width: 750px) 33vw, 100vw',
+              eager: true
+            -%}
+          </div>
+        </div>
+
+        <div class="tbc-category-card__caption">
+          {%- if block.settings.label != blank -%}
+            <h2 class="tbc-category-card__label">{{ block.settings.label | escape }}</h2>
+          {%- endif -%}
+          {%- if block.settings.title != blank -%}
+            <p class="tbc-category-card__title">{{ block.settings.title | escape }}</p>
+          {%- endif -%}
+        </div>
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial Category Trio",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 6,
+  "blocks": [
+    {
+      "type": "category_card",
+      "name": "Category card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Category image"
+        },
+        {
+          "type": "color",
+          "id": "frame_color",
+          "default": "#F5F5F2",
+          "label": "Frame background color"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "default": "Notepads",
+          "label": "Category link label"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "default": "Playful A6 Catnote & Desk Pads",
+          "label": "Editorial tagline"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Category link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial Category Trio",
+      "blocks": [
+        {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#F5F5F2",
+            "label": "Notepads",
+            "title": "Playful A6 Catnote & Desk Pads",
+            "link": "/collections/new-release"
+          }
+        },
+        {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#DCCFC1",
+            "label": "Journals & Notebooks",
+            "title": "Nimbu Mirchi & Let's Talk Editions",
+            "link": "/collections/new-release"
+          }
+        },
+        {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#FED801",
+            "label": "Desk Frames & Bookmarks",
+            "title": "Starry Night, The Kiss & Brass Icons",
+            "link": "/collections/bookmarks-1"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
