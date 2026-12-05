@@ -2,6 +2,9 @@
 impeccable-main/
 .impeccable/
 .gemini/
+frontend-design/
+skill-creator/
+*.zip
 
 # Large product upload media (uploaded directly to Shopify Admin)
 New Products/

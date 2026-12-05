@@ -148,10 +148,12 @@ Strictly architectural `0px` corner radius across cards, inputs, buttons, and ph
 - **Corner Style:** `0px`.
 - **Promo Mat (`.tbc-promo-tile`):** `#FED801` or `#E9D6D2` ground, top centered `Special Elite` header, inset `5 / 6` aspect-ratio product photo mat (`padding: 0 clamp(2.2rem, 3.4vw, 4rem) clamp(2.2rem, 3.4vw, 4rem)`).
 - **Category Mat (`.tbc-category-card`):** `1 / 1` square `#F5F5F2`, `#DCCFC1`, or `#FED801` mat framing a centered square photo, followed by an underlined `<h2>` category heading and `<p>` tagline.
+- **Catalog Product Card (`.product-card-wrapper`):** `1 / 1` Pure White (`#FFFFFF`) frame with `1px solid #E8E8E5` border (darkens to `#242424` on hover), `object-fit: contain` with `1rem` padding so portrait, square, and landscape products render unclipped; bottom-left `0px` `SALE` (`#FED801` / `#242424`) or `SOLD OUT` (`#242424` / `#FFFFFF`) badge; centered `Karla` title and `tabular-nums` INR price without quick-add button clutter.
+- **Collection Index Card (`.collection-card-wrapper`):** `1 / 1` `#F5F5F2` frame (`1px solid #E8E8E5`, `#242424` on hover) in a 5-column desktop / 2-column mobile grid with left-aligned `Karla` title below and no arrow icon.
 
 ### Inputs / Fields
-- **Style:** `#F5F5F2` background, `1px solid rgba(36, 36, 36, 0.45)`, `0px` radius, `4.2rem` min-height, `#242424` caret.
-- **Focus:** Shifts border to `#242424` with `2px solid #242424` outline.
+- **Style:** `#F5F5F2` background, `1px solid rgba(36, 36, 36, 0.45)`, `0px` radius, `4.2rem` min-height, `#242424` caret (shared across newsletter input and collection `Sort by:` selector).
+- **Focus:** Shifts border to `#242424` with `2px solid #242424` outline (`2px` offset).
 
 ### Navigation
 - **Desktop (`>= 990px`):** Centered horizontal cells divided by `1px solid #242424` vertical lines; active link marked with an inset `3px` `#FED801` bottom bar; hover shifts cell fill to `#F5F5F2`.
