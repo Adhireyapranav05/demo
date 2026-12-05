@@ -18,8 +18,10 @@
     </header>
 
     {%- if catalog_collection != blank and catalog_collection.products.size > 0 -%}
+      {%- assign rendered_count = catalog_collection.products.size | at_most: product_limit -%}
       <ul
         class="tbc-paper-catalog__grid{% if section.settings.show_row_divider %} tbc-paper-catalog__grid--divided{% endif %}"
+        data-mobile-collapsed="{% if rendered_count > 4 %}true{% else %}false{% endif %}"
         role="list"
       >
         {%- for product in catalog_collection.products limit: product_limit -%}
@@ -74,6 +76,35 @@
           </li>
         {%- endfor -%}
       </ul>
+
+      {%- if rendered_count > 4 -%}
+        <div class="tbc-paper-catalog__mobile-toggle-wrap">
+          <button
+            type="button"
+            class="tbc-paper-catalog__mobile-toggle"
+            aria-expanded="false"
+            data-label-expand="View all {{ rendered_count }} products"
+            data-label-collapse="Show fewer products"
+          >
+            View all {{ rendered_count }} products
+          </button>
+        </div>
+        <script>
+          (function () {
+            var root = document.getElementById('PaperCatalog-{{ section.id }}');
+            if (!root) return;
+            var grid = root.querySelector('.tbc-paper-catalog__grid');
+            var btn = root.querySelector('.tbc-paper-catalog__mobile-toggle');
+            if (!grid || !btn) return;
+            btn.addEventListener('click', function () {
+              var collapsed = grid.getAttribute('data-mobile-collapsed') === 'true';
+              grid.setAttribute('data-mobile-collapsed', collapsed ? 'false' : 'true');
+              btn.setAttribute('aria-expanded', collapsed ? 'true' : 'false');
+              btn.textContent = collapsed ? btn.dataset.labelCollapse : btn.dataset.labelExpand;
+            });
+          })();
+        </script>
+      {%- endif -%}
     {%- endif -%}
   </div>
 </section>
