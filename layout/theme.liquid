@@ -323,7 +323,10 @@
     </script>
   </head>
 
-  <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
+  <body
+    class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}{% if settings.enable_main_grid and template.name == 'index' %} tbc-page-grid{% endif %}"
+    style="--tbc-grid-opacity: {{ settings.main_grid_opacity | default: 60 | divided_by: 100.0 }};"
+  >
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
     </a>

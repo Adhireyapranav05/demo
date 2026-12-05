@@ -147,9 +147,9 @@ Strictly architectural `0px` corner radius across cards, inputs, buttons, and ph
 ### Cards / Containers
 - **Corner Style:** `0px`.
 - **Promo Mat (`.tbc-promo-tile`):** `#FED801` or `#E9D6D2` ground, top centered `Special Elite` header, inset `5 / 6` aspect-ratio product photo mat (`padding: 0 clamp(2.2rem, 3.4vw, 4rem) clamp(2.2rem, 3.4vw, 4rem)`).
-- **Category Mat (`.tbc-category-card`):** `1 / 1` square `#F5F5F2`, `#DCCFC1`, or `#FED801` mat framing a centered square photo, followed by an underlined `<h2>` category heading and `<p>` tagline.
+- **Category Mat (`.tbc-category-card`):** `1 / 1` square Pure White (`#FFFFFF`) mat with `1px solid #E8E8E5` border at rest, transitioning to Signature Yellow (`#FED801`) with `#242424` border on hover/focus, followed by an underlined `<h2>` category heading and `<p>` tagline.
 - **Catalog Product Card (`.product-card-wrapper`):** `1 / 1` Pure White (`#FFFFFF`) frame with `1px solid #E8E8E5` border (darkens to `#242424` on hover), `object-fit: contain` with `1rem` padding so portrait, square, and landscape products render unclipped; bottom-left `0px` `SALE` (`#FED801` / `#242424`) or `SOLD OUT` (`#242424` / `#FFFFFF`) badge; centered `Karla` title and `tabular-nums` INR price without quick-add button clutter.
-- **Paper Store Catalog Card (`.tbc-paper-card`):** 5-column desktop / 3-column tablet / 2-column mobile grid displaying all store products; top-left 3-line metadata (`Karla` 700 title, product type, `tabular-nums` price), `4 / 5` Pure White (`#FFFFFF`) framed cover with soft `0 6px 18px rgba(36, 36, 36, 0.08)` elevation and `object-fit: contain`, and 2-line description excerpt below.
+- **Paper Store Catalog Card (`.tbc-paper-card`):** 5-column desktop / 3-column tablet / 2-column mobile grid displaying all store products in `name -> category -> cover -> price -> detail` order (each toggleable in Theme Editor, with optional `1px solid #E8E8E5` row divider lines); `4 / 5` Pure White (`#FFFFFF`) framed cover with `object-fit: contain`.
 - **Full-Size Hero Banner Slider (`.tbc-hero-slider`):** Uncropped `16:9` horizontal slide track (`0.75s cubic-bezier(0.22, 1, 0.36, 1)`) with `4.4rem` `#242424`-bordered desktop arrows, touch-swipe support, and `#FED801` active dot indicator.
 - **Collection Index Card (`.collection-card-wrapper`):** `1 / 1` `#F5F5F2` frame (`1px solid #E8E8E5`, `#242424` on hover) in a 5-column desktop / 2-column mobile grid with left-aligned `Karla` title below and no arrow icon.
 
@@ -158,8 +158,8 @@ Strictly architectural `0px` corner radius across cards, inputs, buttons, and ph
 - **Focus:** Shifts border to `#242424` with `2px solid #242424` outline (`2px` offset).
 
 ### Navigation
-- **Desktop (`>= 990px`):** Centered horizontal cells divided by `1px solid #242424` vertical lines; active link marked with an inset `3px` `#FED801` bottom bar; hover shifts cell fill to `#F5F5F2`.
-- **Mobile (`< 990px`):** Single-row utility bar with Dawn drawer toggle left, centered `Special Elite` wordmark, and search/account/cart right.
+- **Desktop (`>= 990px`):** Centered `120rem` bar with yellow stamp logo (`tbc-brand-logo.png`, `4.8rem`) left, horizontal cells divided by `1px solid #242424` vertical lines; active link marked with an inset `3px` `#FED801` bottom bar; hover shifts cell fill to `#F5F5F2`.
+- **Mobile (`< 990px`):** Single-row utility bar with Dawn drawer toggle left, centered stamp logo (`3.8rem`), and search/account/cart right.
 
 ## Do's and Don'ts
 

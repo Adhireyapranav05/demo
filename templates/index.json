@@ -59,7 +59,12 @@
         "heading": "Welcome to The Bookmark & Co.",
         "subheading": "A curated collection of bookmarks, calendars, journals & totes.",
         "collection": "all",
-        "products_to_show": 50
+        "products_to_show": 50,
+        "show_title": true,
+        "show_category": true,
+        "show_price": true,
+        "show_detail": true,
+        "show_row_divider": true
       }
     },
     "editorial_promo_split": {
@@ -100,7 +105,7 @@
         "cat_notepads": {
           "type": "category_card",
           "settings": {
-            "frame_color": "#F5F5F2",
+            "frame_color": "#FED801",
             "label": "Notepads",
             "title": "Playful A6 Catnote & Desk Pads",
             "link": "shopify://collections/new-release"
@@ -109,7 +114,7 @@
         "cat_notebooks": {
           "type": "category_card",
           "settings": {
-            "frame_color": "#DCCFC1",
+            "frame_color": "#FED801",
             "label": "Journals & Notebooks",
             "title": "Nimbu Mirchi & Let's Talk Editions",
             "link": "shopify://collections/new-release"

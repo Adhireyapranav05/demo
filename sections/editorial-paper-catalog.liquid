@@ -10,7 +10,7 @@
   <div class="tbc-paper-catalog__inner">
     <header class="tbc-paper-catalog__header">
       {%- if section.settings.heading != blank -%}
-        <h1 class="tbc-paper-catalog__heading">{{ section.settings.heading | escape }}</h1>
+        <h2 class="tbc-paper-catalog__heading">{{ section.settings.heading | escape }}</h2>
       {%- endif -%}
       {%- if section.settings.subheading != blank -%}
         <p class="tbc-paper-catalog__subheading">{{ section.settings.subheading | escape }}</p>
@@ -18,23 +18,25 @@
     </header>
 
     {%- if catalog_collection != blank and catalog_collection.products.size > 0 -%}
-      <ul class="tbc-paper-catalog__grid" role="list">
+      <ul
+        class="tbc-paper-catalog__grid{% if section.settings.show_row_divider %} tbc-paper-catalog__grid--divided{% endif %}"
+        role="list"
+      >
         {%- for product in catalog_collection.products limit: product_limit -%}
           <li class="tbc-paper-card">
             <a href="{{ product.url }}" class="tbc-paper-card__link">
-              <div class="tbc-paper-card__meta">
-                <h2 class="tbc-paper-card__title">{{ product.title | escape }}</h2>
-                <p class="tbc-paper-card__type">
-                  {{ product.type | default: 'Stationery' | escape }}
-                </p>
-                <p class="tbc-paper-card__price tbc-numeral">
-                  {%- if product.available == false -%}
-                    Sold out
-                  {%- else -%}
-                    {{ product.price | money }}
+              {%- if section.settings.show_title or section.settings.show_category -%}
+                <div class="tbc-paper-card__meta">
+                  {%- if section.settings.show_title -%}
+                    <h2 class="tbc-paper-card__title">{{ product.title | escape }}</h2>
                   {%- endif -%}
-                </p>
-              </div>
+                  {%- if section.settings.show_category -%}
+                    <p class="tbc-paper-card__type">
+                      {{ product.type | default: 'Stationery' | escape }}
+                    </p>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
 
               <div class="tbc-paper-card__cover">
                 {%- if product.featured_media != blank -%}
@@ -53,7 +55,17 @@
                 {%- endif -%}
               </div>
 
-              {%- if product.description != blank -%}
+              {%- if section.settings.show_price -%}
+                <p class="tbc-paper-card__price tbc-numeral">
+                  {%- if product.available == false -%}
+                    Sold out
+                  {%- else -%}
+                    {{ product.price | money }}
+                  {%- endif -%}
+                </p>
+              {%- endif -%}
+
+              {%- if section.settings.show_detail and product.description != blank -%}
                 <p class="tbc-paper-card__desc">
                   {{ product.description | strip_html | truncatewords: 12 }}
                 </p>
@@ -81,7 +93,7 @@
     {
       "type": "text",
       "id": "subheading",
-      "default": "A curated collection of bookmarks, calendars, journals, and totes.",
+      "default": "A curated collection of bookmarks, calendars, journals & totes.",
       "label": "Subheading"
     },
     {
@@ -97,6 +109,40 @@
       "step": 5,
       "default": 50,
       "label": "Maximum products to show"
+    },
+    {
+      "type": "header",
+      "content": "Card element visibility"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_title",
+      "default": true,
+      "label": "Show product name"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_category",
+      "default": true,
+      "label": "Show category"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_price",
+      "default": true,
+      "label": "Show price"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_detail",
+      "default": true,
+      "label": "Show product detail"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_row_divider",
+      "default": true,
+      "label": "Show line separating each row"
     }
   ],
   "presets": [

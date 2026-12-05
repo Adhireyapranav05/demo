@@ -34,6 +34,27 @@
     ]
   },
   {
+    "name": "Main Page Background Grid",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_main_grid",
+        "default": true,
+        "label": "Show graph-paper cross lines on main page"
+      },
+      {
+        "type": "range",
+        "id": "main_grid_opacity",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "unit": "%",
+        "default": 60,
+        "label": "Graph-paper line opacity"
+      }
+    ]
+  },
+  {
     "name": "t:settings_schema.colors.name",
     "settings": [
       {
