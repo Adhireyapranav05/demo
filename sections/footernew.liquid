@@ -1,0 +1,1189 @@
+{% comment %}theme-check-disable MissingAsset{% endcomment %}
+
+<footer class="sf-footer" id="footer-{{ section.id }}">
+
+  <!-- ═══════════════════════════════════════
+       TOP TRIM — kolam border
+  ═══════════════════════════════════════ -->
+  <div class="sf-top-trim"></div>
+
+  <!-- ═══════════════════════════════════════
+       NEWSLETTER BAND
+  ═══════════════════════════════════════ -->
+  <div class="sf-newsletter-band">
+
+    {% if section.settings.show_elephant_motif %}
+      <div class="sf-elephant sf-elephant--left" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none">
+          <ellipse cx="60" cy="100" rx="42" ry="48" fill="rgba(197,163,104,0.12)" stroke="#C5A368" stroke-width="1.2"/>
+          <ellipse cx="60" cy="72" rx="28" ry="26" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M32 110 Q18 130 22 150 Q28 155 34 148 Q36 135 40 122" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M88 110 Q102 130 98 150 Q92 155 86 148 Q84 135 80 122" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M44 148 Q46 160 52 158" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M76 148 Q74 160 68 158" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M50 128 Q48 140 50 148" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M70 128 Q72 140 70 148" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <ellipse cx="45" cy="75" rx="5" ry="6" fill="rgba(197,163,104,0.15)" stroke="#C5A368" stroke-width="1"/>
+          <ellipse cx="75" cy="75" rx="5" ry="6" fill="rgba(197,163,104,0.15)" stroke="#C5A368" stroke-width="1"/>
+          <circle cx="48" cy="74" r="2" fill="#C5A368" opacity="0.4"/>
+          <circle cx="72" cy="74" r="2" fill="#C5A368" opacity="0.4"/>
+          <path d="M46 62 Q48 50 60 48 Q72 50 74 62" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M38 78 Q28 85 26 96" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M26 96 Q24 112 30 124" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M55 48 Q58 30 54 18 Q50 10 52 4" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M65 48 Q62 30 66 18" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <circle cx="52" cy="4" r="3" fill="#C5A368" opacity="0.5"/>
+          <rect x="42" y="56" width="36" height="6" rx="3" fill="rgba(197,163,104,0.2)" stroke="#C5A368" stroke-width="0.8"/>
+          <polygon points="55,40 60,32 65,40" fill="#C5A368" opacity="0.35"/>
+        </svg>
+      </div>
+    {% endif %}
+
+    <div class="sf-newsletter-content">
+      <h2 class="sf-newsletter-title">{{ section.settings.newsletter_title | default: 'GET ON THE LIST' }}</h2>
+      <p class="sf-newsletter-desc">{{ section.settings.newsletter_desc | default: 'Perks include 5% off your first online order. Be the first to know about new collections, store launches, sales and much more!' }}</p>
+
+      {% form 'customer', class: 'sf-newsletter-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        {% if form.posted_successfully? %}
+          <p class="sf-newsletter-success">✦ Thank you for subscribing! Watch your inbox for exclusive offers.</p>
+        {% else %}
+          <div class="sf-newsletter-input-wrap">
+            <input
+              type="email"
+              name="contact[email]"
+              id="NewsletterForm--{{ section.id }}"
+              class="sf-newsletter-input"
+              value="{{ form.email }}"
+              autocorrect="off"
+              autocapitalize="off"
+              autocomplete="email"
+              placeholder="{{ section.settings.newsletter_placeholder | default: 'Enter your email' }}"
+              required
+            >
+            <button type="submit" class="sf-newsletter-btn">
+              {{ section.settings.newsletter_btn | default: 'Submit' }}
+            </button>
+          </div>
+          {% if form.errors %}
+            <p class="sf-newsletter-error">{{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}</p>
+          {% endif %}
+        {% endif %}
+      {% endform %}
+    </div>
+
+    {% if section.settings.show_elephant_motif %}
+      <div class="sf-elephant sf-elephant--right" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none" style="transform:scaleX(-1)">
+          <ellipse cx="60" cy="100" rx="42" ry="48" fill="rgba(197,163,104,0.12)" stroke="#C5A368" stroke-width="1.2"/>
+          <ellipse cx="60" cy="72" rx="28" ry="26" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M32 110 Q18 130 22 150 Q28 155 34 148 Q36 135 40 122" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M88 110 Q102 130 98 150 Q92 155 86 148 Q84 135 80 122" fill="rgba(197,163,104,0.1)" stroke="#C5A368" stroke-width="1"/>
+          <path d="M44 148 Q46 160 52 158" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M76 148 Q74 160 68 158" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M50 128 Q48 140 50 148" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M70 128 Q72 140 70 148" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <ellipse cx="45" cy="75" rx="5" ry="6" fill="rgba(197,163,104,0.15)" stroke="#C5A368" stroke-width="1"/>
+          <ellipse cx="75" cy="75" rx="5" ry="6" fill="rgba(197,163,104,0.15)" stroke="#C5A368" stroke-width="1"/>
+          <circle cx="48" cy="74" r="2" fill="#C5A368" opacity="0.4"/>
+          <circle cx="72" cy="74" r="2" fill="#C5A368" opacity="0.4"/>
+          <path d="M46 62 Q48 50 60 48 Q72 50 74 62" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <path d="M38 78 Q28 85 26 96" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M26 96 Q24 112 30 124" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M55 48 Q58 30 54 18 Q50 10 52 4" fill="none" stroke="#C5A368" stroke-width="1.2"/>
+          <path d="M65 48 Q62 30 66 18" fill="none" stroke="#C5A368" stroke-width="1"/>
+          <circle cx="52" cy="4" r="3" fill="#C5A368" opacity="0.5"/>
+          <rect x="42" y="56" width="36" height="6" rx="3" fill="rgba(197,163,104,0.2)" stroke="#C5A368" stroke-width="0.8"/>
+          <polygon points="55,40 60,32 65,40" fill="#C5A368" opacity="0.35"/>
+        </svg>
+      </div>
+    {% endif %}
+
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       KOLAM DIVIDER between newsletter & links
+  ═══════════════════════════════════════ -->
+  <div class="sf-mid-trim"></div>
+
+  <!-- ═══════════════════════════════════════
+       MAIN FOOTER LINKS
+  ═══════════════════════════════════════ -->
+  <div class="sf-main">
+    <div class="sf-main__inner">
+
+      <!-- Col 1 -->
+      {% if section.settings.menu_1 != blank %}
+        <div class="sf-col">
+          <h3 class="sf-col__title sf-col__title--toggle" data-sf-col-toggle>
+            <span class="sf-col__dot" aria-hidden="true"></span>
+            {{ section.settings.menu_1_title | default: 'Shop' }}
+            <svg class="sf-col__chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </h3>
+          <ul class="sf-col__list sf-col__body" role="list">
+            {% for link in linklists[section.settings.menu_1].links %}
+              <li><a href="{{ link.url }}" class="sf-col__link">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      <!-- Col 2 -->
+      {% if section.settings.menu_2 != blank %}
+        <div class="sf-col">
+          <h3 class="sf-col__title sf-col__title--toggle" data-sf-col-toggle>
+            <span class="sf-col__dot" aria-hidden="true"></span>
+            {{ section.settings.menu_2_title | default: 'Quick Links' }}
+            <svg class="sf-col__chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </h3>
+          <ul class="sf-col__list sf-col__body" role="list">
+            {% for link in linklists[section.settings.menu_2].links %}
+              <li><a href="{{ link.url }}" class="sf-col__link">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      <!-- Col 3 -->
+      {% if section.settings.menu_3 != blank %}
+        <div class="sf-col">
+          <h3 class="sf-col__title sf-col__title--toggle" data-sf-col-toggle>
+            <span class="sf-col__dot" aria-hidden="true"></span>
+            {{ section.settings.menu_3_title | default: 'About Us' }}
+            <svg class="sf-col__chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </h3>
+          <ul class="sf-col__list sf-col__body" role="list">
+            {% for link in linklists[section.settings.menu_3].links %}
+              <li><a href="{{ link.url }}" class="sf-col__link">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      <!-- Col 4 -->
+      {% if section.settings.menu_4 != blank %}
+        <div class="sf-col">
+          <h3 class="sf-col__title sf-col__title--toggle" data-sf-col-toggle>
+            <span class="sf-col__dot" aria-hidden="true"></span>
+            {{ section.settings.menu_4_title | default: 'Craft & Care' }}
+            <svg class="sf-col__chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </h3>
+          <ul class="sf-col__list sf-col__body" role="list">
+            {% for link in linklists[section.settings.menu_4].links %}
+              <li><a href="{{ link.url }}" class="sf-col__link">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      <!-- Col 5 — Brand info -->
+      <div class="sf-col sf-col--brand">
+        {% if section.settings.footer_logo %}
+          <a href="{{ routes.root_url }}" class="sf-brand-logo-link">
+            {{
+              section.settings.footer_logo
+              | image_url: width: 200
+              | image_tag:
+                loading: 'lazy',
+                class: 'sf-brand-logo',
+                alt: shop.name
+            }}
+          </a>
+        {% else %}
+          <a href="{{ routes.root_url }}" class="sf-brand-name-link">
+            <span class="sf-brand-name">{{ shop.name }}</span>
+            {% if section.settings.brand_tagline != blank %}
+              <span class="sf-brand-tagline">{{ section.settings.brand_tagline }}</span>
+            {% endif %}
+          </a>
+        {% endif %}
+
+        {% if section.settings.contact_email != blank %}
+          <a href="mailto:{{ section.settings.contact_email }}" class="sf-contact-link">
+            {{ section.settings.contact_email }}
+          </a>
+        {% endif %}
+
+        {% if section.settings.contact_phone != blank %}
+          <a href="tel:{{ section.settings.contact_phone | remove: ' ' }}" class="sf-contact-link">
+            {{ section.settings.contact_phone }}
+          </a>
+        {% endif %}
+
+        {% if section.settings.social_label != blank %}
+          <p class="sf-social-label">{{ section.settings.social_label }}</p>
+        {% endif %}
+
+        <div class="sf-social">
+          {% if section.settings.social_instagram != blank %}
+            <a href="{{ section.settings.social_instagram }}" class="sf-social__link" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          {% endif %}
+          {% if section.settings.social_facebook != blank %}
+            <a href="{{ section.settings.social_facebook }}" class="sf-social__link" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          {% endif %}
+          {% if section.settings.social_youtube != blank %}
+            <a href="{{ section.settings.social_youtube }}" class="sf-social__link" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          {% endif %}
+          {% if section.settings.social_pinterest != blank %}
+            <a href="{{ section.settings.social_pinterest }}" class="sf-social__link" target="_blank" rel="noopener" aria-label="Pinterest">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.853 0 1.267.641 1.267 1.408 0 .858-.546 2.14-.828 3.33-.236.995.499 1.806 1.476 1.806 1.771 0 3.132-1.867 3.132-4.563 0-2.387-1.715-4.054-4.163-4.054-2.834 0-4.498 2.126-4.498 4.322 0 .856.33 1.772.741 2.273a.3.3 0 0 1 .069.284c-.076.313-.244.995-.277 1.134-.044.183-.146.221-.337.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            </a>
+          {% endif %}
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       POPULAR CATEGORIES BAND
+  ═══════════════════════════════════════ -->
+  {% if section.settings.popular_categories != blank %}
+    <div class="sf-popular">
+      <div class="sf-popular__inner">
+        <h4 class="sf-popular__title">Popular Categories</h4>
+        <p class="sf-popular__links">
+          {%- assign cats = section.settings.popular_categories | split: '|' -%}
+          {%- for cat in cats -%}
+            {%- assign cat_clean = cat | strip -%}
+            {%- unless forloop.first %}<span class="sf-popular__sep" aria-hidden="true"> | </span>{%- endunless -%}
+            <a href="/collections/{{ cat_clean | handleize }}" class="sf-popular__link">{{ cat_clean }}</a>
+          {%- endfor -%}
+        </p>
+      </div>
+    </div>
+  {% endif %}
+
+  <!-- ═══════════════════════════════════════
+       BOTTOM KOLAM TRIM
+  ═══════════════════════════════════════ -->
+  <div class="sf-kolam-trim"></div>
+
+  <!-- ═══════════════════════════════════════
+       STORE LOCATIONS BAR
+  ═══════════════════════════════════════ -->
+  {% if section.settings.store_locations != blank %}
+    <div class="sf-locations">
+      <p class="sf-locations__text">
+        <span class="sf-locations__label">We are located in: </span>
+        {{ section.settings.store_locations }}
+      </p>
+    </div>
+  {% endif %}
+
+  <!-- ═══════════════════════════════════════
+       PAYMENT ICONS BAR
+  ═══════════════════════════════════════ -->
+  <div class="sf-payment-bar">
+    <div class="sf-payment-bar__inner">
+      <div class="sf-payment-icons">
+        {%- for type in shop.enabled_payment_types -%}
+          {{ type | payment_type_svg_tag: class: 'sf-payment-icon' }}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       COPYRIGHT BAR
+  ═══════════════════════════════════════ -->
+  <div class="sf-copyright">
+    <p class="sf-copyright__text">
+      &copy; {{ 'now' | date: '%Y' }}, {{ shop.name }}. {{ section.settings.copyright_suffix | default: 'All Rights Reserved.' }}
+      {% if section.settings.show_powered_by %}
+        <span class="sf-powered">Powered by <a href="https://www.shopify.com" target="_blank" rel="noopener">Shopify</a></span>
+      {% endif %}
+    </p>
+  </div>
+
+</footer>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Sans+3:wght@300;400;600;700&display=swap');
+
+  #footer-{{ section.id }},
+  .sf-footer {
+    --sf-indigo:       {{ section.settings.color_indigo }};
+    --sf-crimson:      {{ section.settings.color_crimson }};
+    --sf-gold:         {{ section.settings.color_gold }};
+    --sf-gold-light:   {{ section.settings.color_gold_light }};
+    --sf-gold-bright:  {{ section.settings.color_gold_bright }};
+    --sf-emerald:      {{ section.settings.color_emerald }};
+    --sf-cream:        {{ section.settings.color_cream }};
+    --sf-offwhite:     {{ section.settings.color_offwhite }};
+    --sf-text:         {{ section.settings.color_text }};
+    --sf-muted:        {{ section.settings.color_muted }};
+    --sf-font-display: 'Special Elite', monospace;
+    --sf-font-body:    'Source Sans 3', sans-serif;
+    background: var(--sf-offwhite);
+    position: relative;
+  }
+
+  /* ══════════════════════════════════
+     TOP TRIM
+  ══════════════════════════════════ */
+  .sf-top-trim {
+    height: 12px;
+    background: repeating-linear-gradient(
+      90deg,
+      var(--sf-emerald)    0px,  var(--sf-emerald)    6px,
+      var(--sf-gold)       6px,  var(--sf-gold)       12px,
+      var(--sf-gold-bright)12px, var(--sf-gold-bright)16px,
+      var(--sf-indigo)     16px, var(--sf-indigo)     20px,
+      var(--sf-gold)       20px, var(--sf-gold)       24px
+    );
+    opacity: 0.75;
+  }
+
+  /* ══════════════════════════════════
+     NEWSLETTER BAND
+  ══════════════════════════════════ */
+  .sf-newsletter-band {
+    background: var(--sf-cream);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 40px 0 36px;
+    border-bottom: 1px solid rgba(197,163,104,0.25);
+    overflow: hidden;
+  }
+
+  .sf-elephant {
+    flex-shrink: 0;
+    width: clamp(80px, 10vw, 130px);
+    opacity: 0.9;
+    align-self: flex-end;
+    padding-bottom: 0;
+  }
+
+  .sf-newsletter-content {
+    flex: 1;
+    max-width: 660px;
+    text-align: center;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .sf-newsletter-title {
+    font-family: var(--sf-font-display);
+    font-size: calc(clamp(1.5rem, 3vw, 2.2rem) * var(--ap-body-scale));
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sf-indigo);
+    margin: 0 0 10px;
+  }
+
+  .sf-newsletter-desc {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.92rem * var(--ap-body-scale));
+    color: var(--sf-muted);
+    line-height: 1.65;
+    margin: 0 0 24px;
+    letter-spacing: 0.02em;
+  }
+
+  .sf-newsletter-input-wrap {
+    display: flex;
+    max-width: 520px;
+    margin: 0 auto;
+    border: 1.5px solid rgba(197,163,104,0.5);
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(197,163,104,0.12);
+  }
+
+  .sf-newsletter-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 13px 20px;
+    font-family: var(--sf-font-body);
+    font-size: calc(0.95rem * var(--ap-body-scale));
+    color: var(--sf-text);
+    background: transparent;
+    letter-spacing: 0.03em;
+  }
+
+  .sf-newsletter-input::placeholder { color: #b0a090; }
+
+  .sf-newsletter-btn {
+    padding: 13px 36px;
+    background: var(--sf-emerald);
+    color: #fff;
+    border: none;
+    font-family: var(--sf-font-body);
+    font-size: calc(0.92rem * var(--ap-body-scale));
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: background 0.25s ease;
+    white-space: nowrap;
+  }
+
+  .sf-newsletter-btn:hover {
+    background: {{ section.settings.color_btn_hover }};
+  }
+
+  .sf-newsletter-success {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.95rem * var(--ap-body-scale));
+    color: var(--sf-emerald);
+    letter-spacing: 0.06em;
+    padding: 12px;
+  }
+
+  .sf-newsletter-error {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.82rem * var(--ap-body-scale));
+    color: #c0392b;
+    margin-top: 8px;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+    .sf-elephant { display: none; }
+    .sf-newsletter-band { padding: 32px 20px 28px; }
+    .sf-newsletter-input-wrap { flex-direction: column; }
+    .sf-newsletter-btn { padding: 12px; }
+  }
+
+  /* ══════════════════════════════════
+     MID TRIM
+  ══════════════════════════════════ */
+  .sf-mid-trim {
+    height: 18px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18' viewBox='0 0 24 18'%3E%3Crect x='0' y='0' width='24' height='2' fill='%234EB849' opacity='0.45'/%3E%3Crect x='0' y='16' width='24' height='2' fill='%234EB849' opacity='0.45'/%3E%3Cpolygon points='12,4 15,9 12,14 9,9' fill='none' stroke='%23C5A368' stroke-width='1' opacity='0.7'/%3E%3Ccircle cx='12' cy='9' r='1.2' fill='%23C5A368' opacity='0.75'/%3E%3Ccircle cx='0' cy='9' r='1' fill='%23C5A368' opacity='0.45'/%3E%3Ccircle cx='24' cy='9' r='1' fill='%23C5A368' opacity='0.45'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-size: 24px 18px;
+    background-position: center;
+  }
+
+  /* ══════════════════════════════════
+     MAIN FOOTER COLUMNS
+  ══════════════════════════════════ */
+  .sf-main {
+    padding: 48px 0 40px;
+  }
+
+  .sf-main__inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) 220px;
+    gap: 40px 32px;
+    align-items: start;
+  }
+
+  /* Brand col always stays on the far right */
+  .sf-col--brand {
+    grid-column: 5;
+    grid-row: 1;
+    align-items: flex-end !important;
+    text-align: right;
+  }
+
+  .sf-col--brand .sf-brand-logo-link,
+  .sf-col--brand .sf-brand-name-link {
+    align-items: flex-end;
+  }
+
+  .sf-col--brand .sf-social {
+    justify-content: flex-end;
+  }
+
+  .sf-col--brand .sf-social-label,
+  .sf-col--brand .sf-contact-link {
+    text-align: right;
+  }
+
+
+  @media (max-width: 1100px) {
+    .sf-main__inner {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .sf-col--brand { grid-column: 1 / -1; text-align: center; align-items: center; }
+  }
+
+  @media (max-width: 640px) {
+    .sf-main__inner {
+      grid-template-columns: 1fr;   /* stack to single column on mobile */
+      padding: 0;
+      gap: 0;
+    }
+    .sf-col--brand { grid-column: 1; }
+
+    /* Each col is a bordered accordion row */
+    .sf-col {
+      border-bottom: 1px solid rgba(197,163,104,0.18);
+      padding: 0 20px;
+    }
+
+    /* Title row becomes a tap-to-expand button */
+    .sf-col__title--toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      padding: 16px 0;
+      margin: 0;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Hide the decorative dot on mobile */
+    .sf-col__title--toggle .sf-col__dot { display: none; }
+
+    /* Chevron */
+    .sf-col__chevron {
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+      color: var(--sf-gold, #C5A368);
+    }
+
+    .sf-col__title--toggle.sf-open .sf-col__chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Collapse body by default, reveal when open */
+    .sf-col__body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.32s ease;
+    }
+
+    .sf-col__title--toggle.sf-open + .sf-col__body {
+      max-height: 600px;
+    }
+
+    /* Brand col is always visible */
+    .sf-col--brand .sf-col__title--toggle { display: none; }
+    .sf-col--brand .sf-col__body { max-height: none; overflow: visible; }
+  }
+
+  /* On desktop chevron stays hidden */
+  @media (min-width: 641px) {
+    .sf-col__chevron { display: none; }
+  }
+
+  .sf-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .sf-col__title {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.82rem * var(--ap-heading-scale));
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--sf-text);
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(197,163,104,0.25);
+  }
+
+  .sf-col__dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--sf-emerald);
+    flex-shrink: 0;
+    box-shadow: 0 0 0 2px rgba(78,184,73,0.2);
+  }
+
+  .sf-col__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .sf-col__link {
+    display: block;
+    font-family: var(--sf-font-body);
+    font-size: calc(0.9rem * var(--ap-body-scale));
+    color: var(--sf-muted);
+    text-decoration: none;
+    padding: 6px 0;
+    letter-spacing: 0.03em;
+    transition: all 0.18s ease;
+    border-bottom: 1px solid rgba(197,163,104,0.08);
+    position: relative;
+    padding-left: 0;
+  }
+
+  .sf-col__link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%) scaleX(0);
+    width: 14px;
+    height: 1px;
+    background: var(--sf-gold);
+    transition: transform 0.2s ease;
+    transform-origin: left;
+  }
+
+  .sf-col__link:hover {
+    color: var(--sf-crimson);
+    padding-left: 20px;
+  }
+
+  .sf-col__link:hover::before {
+    transform: translateY(-50%) scaleX(1);
+  }
+
+  /* Brand col */
+  .sf-col--brand {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sf-brand-logo-link,
+  .sf-brand-name-link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-decoration: none;
+    margin-bottom: 6px;
+  }
+
+  .sf-brand-logo {
+    height: 56px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .sf-brand-name {
+    font-family: var(--sf-font-display);
+    font-size: calc(1.4rem * var(--ap-body-scale));
+    font-style: italic;
+    color: var(--sf-indigo);
+    letter-spacing: 0.06em;
+  }
+
+  .sf-brand-tagline {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.6rem * var(--ap-body-scale));
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--sf-gold);
+    margin-top: 2px;
+  }
+
+  .sf-contact-link {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.82rem * var(--ap-body-scale));
+    color: var(--sf-muted);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: color 0.18s;
+    display: block;
+  }
+
+  .sf-contact-link:hover { color: var(--sf-crimson); }
+
+  .sf-social-label {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.72rem * var(--ap-body-scale));
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--sf-muted);
+    margin: 8px 0 4px;
+  }
+
+  .sf-social {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .sf-social__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1.5px solid rgba(197,163,104,0.4);
+    border-radius: 50%;
+    color: var(--sf-indigo);
+    text-decoration: none;
+    transition: all 0.22s ease;
+  }
+
+  .sf-social__link:hover {
+    background: var(--sf-crimson);
+    border-color: var(--sf-crimson);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+
+  /* ══════════════════════════════════
+     POPULAR CATEGORIES
+  ══════════════════════════════════ */
+  .sf-popular {
+    background: var(--sf-cream);
+    border-top: 1px solid rgba(197,163,104,0.2);
+    border-bottom: 1px solid rgba(197,163,104,0.2);
+    padding: 20px 0;
+  }
+
+  .sf-popular__inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  @media (max-width: 640px) {
+    .sf-popular__inner { padding: 0 20px; }
+  }
+
+  .sf-popular__title {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.75rem * var(--ap-body-scale));
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--sf-text);
+    margin: 0 0 10px;
+  }
+
+  .sf-popular__links {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.82rem * var(--ap-body-scale));
+    color: var(--sf-muted);
+    line-height: 1.9;
+    margin: 0;
+  }
+
+  .sf-popular__link {
+    color: var(--sf-muted);
+    text-decoration: none;
+    transition: color 0.18s;
+  }
+
+  .sf-popular__link:hover { color: var(--sf-crimson); }
+
+  .sf-popular__sep { color: rgba(197,163,104,0.5); }
+
+  /* ══════════════════════════════════
+     KOLAM TRIM
+  ══════════════════════════════════ */
+  .sf-kolam-trim {
+    height: 22px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'%3E%3Crect x='0' y='0' width='40' height='2.5' fill='%231A1B5E' opacity='0.18'/%3E%3Crect x='0' y='19.5' width='40' height='2.5' fill='%231A1B5E' opacity='0.18'/%3E%3Cpolygon points='20,4 24,11 20,18 16,11' fill='none' stroke='%23C5A368' stroke-width='1.2' opacity='0.6'/%3E%3Ccircle cx='20' cy='11' r='1.5' fill='%23C5A368' opacity='0.7'/%3E%3Ccircle cx='0' cy='11' r='1.2' fill='%23C5A368' opacity='0.4'/%3E%3Ccircle cx='40' cy='11' r='1.2' fill='%23C5A368' opacity='0.4'/%3E%3Crect x='0' y='9.5' width='7' height='3' rx='1.5' fill='%234EB849' opacity='0.3'/%3E%3Crect x='33' y='9.5' width='7' height='3' rx='1.5' fill='%234EB849' opacity='0.3'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-size: 40px 22px;
+    background-position: center;
+  }
+
+  /* ══════════════════════════════════
+     STORE LOCATIONS
+  ══════════════════════════════════ */
+  .sf-locations {
+    background: #fff;
+    padding: 10px 40px;
+    border-bottom: 1px solid rgba(197,163,104,0.15);
+  }
+
+  .sf-locations__text {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.8rem * var(--ap-body-scale));
+    color: var(--sf-muted);
+    text-align: center;
+    margin: 0;
+    letter-spacing: 0.04em;
+  }
+
+  .sf-locations__label {
+    font-weight: 700;
+    color: var(--sf-text);
+  }
+
+  /* ══════════════════════════════════
+     PAYMENT BAR
+  ══════════════════════════════════ */
+  .sf-payment-bar {
+    background: #fff;
+    padding: 10px 40px;
+    border-bottom: 1px solid rgba(197,163,104,0.1);
+  }
+
+  .sf-payment-bar__inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .sf-payment-icons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .sf-payment-icon {
+    height: 24px;
+    width: auto;
+    opacity: 0.75;
+    filter: grayscale(0.2);
+  }
+
+  /* ══════════════════════════════════
+     COPYRIGHT
+  ══════════════════════════════════ */
+  .sf-copyright {
+    background: {{ section.settings.copyright_bg | default: 'var(--sf-indigo)' }};
+    padding: 14px 40px;
+    text-align: center;
+  }
+
+  .sf-copyright__text {
+    font-family: var(--sf-font-body);
+    font-size: calc(0.8rem * var(--ap-body-scale));
+    color: {{ section.settings.copyright_text | default: 'rgba(255,255,255,0.6)' }};
+    margin: 0;
+    letter-spacing: 0.06em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .sf-powered {
+    opacity: 0.5;
+    font-size: calc(0.72rem * var(--ap-body-scale));
+  }
+
+  .sf-powered a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .sf-powered a:hover { color: var(--sf-gold-light); }
+
+  @media (max-width: 640px) {
+    .sf-copyright { padding: 14px 20px; }
+    .sf-payment-bar { padding: 10px 20px; }
+    .sf-locations { padding: 10px 20px; }
+  }
+</style>
+
+<script>
+  (function() {
+    // Footer accordion — mobile only
+    document.querySelectorAll('[data-sf-col-toggle]').forEach(function(title) {
+      title.addEventListener('click', function() {
+        // Only act on mobile
+        if (window.innerWidth > 640) return;
+        var body = title.nextElementSibling;
+        while (body && !body.classList.contains('sf-col__body')) {
+          body = body.nextElementSibling;
+        }
+        if (!body) return;
+        var isOpen = title.classList.contains('sf-open');
+        title.classList.toggle('sf-open', !isOpen);
+        body.style.maxHeight = isOpen ? '0' : body.scrollHeight + 'px';
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Footer",
+  "tag": "footer",
+  "class": "sf-footer-wrapper",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Newsletter"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_title",
+      "label": "Heading",
+      "default": "GET ON THE LIST"
+    },
+    {
+      "type": "textarea",
+      "id": "newsletter_desc",
+      "label": "Description",
+      "default": "Perks include 5% off your first online order. Be the first to know about new collections, store launches, sales and much more!"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_placeholder",
+      "label": "Input placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_btn",
+      "label": "Button label",
+      "default": "Submit"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_elephant_motif",
+      "label": "Show decorative elephant motifs",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Navigation Columns"
+    },
+    {
+      "type": "text",
+      "id": "menu_1_title",
+      "label": "Column 1 heading",
+      "default": "Shop"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_1",
+      "label": "Column 1 menu"
+    },
+    {
+      "type": "text",
+      "id": "menu_2_title",
+      "label": "Column 2 heading",
+      "default": "Quick Links"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_2",
+      "label": "Column 2 menu"
+    },
+    {
+      "type": "text",
+      "id": "menu_3_title",
+      "label": "Column 3 heading",
+      "default": "About Us"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_3",
+      "label": "Column 3 menu"
+    },
+    {
+      "type": "text",
+      "id": "menu_4_title",
+      "label": "Column 4 heading",
+      "default": "Craft & Care"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_4",
+      "label": "Column 4 menu"
+    },
+    {
+      "type": "header",
+      "content": "Brand Info"
+    },
+    {
+      "type": "image_picker",
+      "id": "footer_logo",
+      "label": "Footer logo"
+    },
+    {
+      "type": "text",
+      "id": "brand_tagline",
+      "label": "Brand tagline (below logo)",
+      "default": "INDIA"
+    },
+    {
+      "type": "text",
+      "id": "contact_email",
+      "label": "Contact email"
+    },
+    {
+      "type": "text",
+      "id": "contact_phone",
+      "label": "Contact phone"
+    },
+    {
+      "type": "text",
+      "id": "social_label",
+      "label": "Social label text",
+      "default": "Get inspired - follow us!"
+    },
+    {
+      "type": "url",
+      "id": "social_instagram",
+      "label": "Instagram URL"
+    },
+    {
+      "type": "url",
+      "id": "social_facebook",
+      "label": "Facebook URL"
+    },
+    {
+      "type": "url",
+      "id": "social_youtube",
+      "label": "YouTube URL"
+    },
+    {
+      "type": "url",
+      "id": "social_pinterest",
+      "label": "Pinterest URL"
+    },
+    {
+      "type": "header",
+      "content": "Popular Categories"
+    },
+    {
+      "type": "textarea",
+      "id": "popular_categories",
+      "label": "Categories (separate with |)",
+      "info": "e.g. Kanchipuram Silk Sarees | Bridal Sarees | Mysore Silk Sarees",
+      "default": "Kanchipuram Silk Sarees | Bridal Sarees | Mysore Silk Sarees | Banarasi Silk Sarees | Cotton Sarees | Silk Sarees | Tussar Silk | Organza Silk"
+    },
+    {
+      "type": "header",
+      "content": "Store & Legal"
+    },
+    {
+      "type": "textarea",
+      "id": "store_locations",
+      "label": "Store locations text",
+      "default": "Chennai - T. Nagar | Chennai - Adyar | Mumbai - Vile Parle East"
+    },
+    {
+      "type": "text",
+      "id": "copyright_suffix",
+      "label": "Copyright suffix",
+      "default": "All Rights Reserved."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colors"
+    },
+    {
+      "type": "color",
+      "id": "color_offwhite",
+      "label": "Footer background",
+      "default": "#F9F6EE"
+    },
+    {
+      "type": "color",
+      "id": "color_cream",
+      "label": "Newsletter band background",
+      "default": "#F5EFE0"
+    },
+    {
+      "type": "color",
+      "id": "color_indigo",
+      "label": "Primary (indigo) — headings, copyright bar",
+      "default": "#1A1B5E"
+    },
+    {
+      "type": "color",
+      "id": "color_crimson",
+      "label": "Hover accent (crimson)",
+      "default": "#8B1A1A"
+    },
+    {
+      "type": "color",
+      "id": "color_gold",
+      "label": "Gold — borders, trims",
+      "default": "#C5A368"
+    },
+    {
+      "type": "color",
+      "id": "color_gold_light",
+      "label": "Gold light — copyright link hover",
+      "default": "#E8CF85"
+    },
+    {
+      "type": "color",
+      "id": "color_gold_bright",
+      "label": "Gold bright — top trim stripe",
+      "default": "#F0D878"
+    },
+    {
+      "type": "color",
+      "id": "color_emerald",
+      "label": "Emerald — subscribe button, dots, trims",
+      "default": "#4EB849"
+    },
+    {
+      "type": "color",
+      "id": "color_btn_bg",
+      "label": "Newsletter button background",
+      "default": "#4EB849"
+    },
+    {
+      "type": "color",
+      "id": "color_btn_text",
+      "label": "Newsletter button text",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "color_btn_hover",
+      "label": "Newsletter button hover background",
+      "default": "#3da03a"
+    },
+    {
+      "type": "color",
+      "id": "color_text",
+      "label": "Body text (dark)",
+      "default": "#2C1810"
+    },
+    {
+      "type": "color",
+      "id": "color_muted",
+      "label": "Muted text — links, descriptions",
+      "default": "#7a6a5a"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_powered_by",
+      "label": "Show 'Powered by Shopify'",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Copyright Bar Colors"
+    },
+    {
+      "type": "color",
+      "id": "copyright_bg",
+      "label": "Copyright bar background",
+      "default": "#0A0A0A"
+    },
+    {
+      "type": "color",
+      "id": "copyright_text",
+      "label": "Copyright text color",
+      "default": "#B8962E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 3,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_Nm77gB": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_iERWew": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "tote-bag"
+          }
+        },
+        "featured_collection_3bG7h3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "planner"
+          }
+        },
+        "featured_collection_bzHDEn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "calendar"
+          }
+        },
+        "featured_collection_rnGqtD": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bookmarks"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_iERWew",
+        "featured_collection_3bG7h3",
+        "featured_collection_bzHDEn",
+        "featured_collection_rnGqtD"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "Collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "collection_list_Nm77gB"
+  ]
+}

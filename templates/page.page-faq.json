@@ -1,0 +1,117 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "collapsible_content_KMxwBz": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_Ymk7bJ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long will my order take?",
+            "icon": "truck",
+            "row_content": "<p>All orders usually gets shipped within 3-5 working days. So you can expect a delivery between 5-10 days.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cpi7NC": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I received a damaged product. What do I do?",
+            "icon": "box",
+            "row_content": "<p>Please do not worry. Drop us a mail at hello.thebookmarkandco@gmail.com with images of the damaged product within 15 days of receiving the order. We will check and have the product replaced or refund your money whichever is preferred.</p><p>Complete amount will be refunded and it can reflect in your account in 7-10 business days from the refund processed date.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ChYaLn": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I cancel my order?",
+            "icon": "return",
+            "row_content": "<p>Please mail us at hello.thebookmarkandco@gmail.com  for cancellation request if your order has not been shipped yet.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KqLFC8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When can I cancel my order?",
+            "icon": "stopwatch",
+            "row_content": "<p>Orders can be cancelled only if it has not been shipped from our warehouse.</p><p></p><p>No cancellation applicable for customised products once the order is placed.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dKihbz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When do I get my refund for the cancelled order?",
+            "icon": "price_tag",
+            "row_content": "<p>If the payment was by credit/ debit card or net-banking, the money will be refunded to your credit/debit card or net-banking account, respectively. Typically, refunds are processed between 5-7 working days.</p><p>Please note that we depend on the debit/credit card issuing bank to ensure that the money is refunded to your account. We only control the release of funds from our side. There is little we can do in case there is a delay from the bank’s end.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_K3UBYb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I placed an order but entered the wrong shipping address, what can I do?",
+            "icon": "map_pin",
+            "row_content": "<p>If you place an order with an incorrect shipping address, you can message me to correct it, only if the order has not already been shipped. If an order has already been shipped and does not arrive due to an incorrect or incomplete shipping address on the order, unfortunately I will not be able to offer a refund as it is the buyer's responsibility to provide a correct shipping address.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_THDBEt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you take custom/personalized orders?",
+            "icon": "clipboard",
+            "row_content": "<p>I surely take custom orders with a minimum order quantity for specific products.</p><p>Please drop me an Email at hello.thebookmarkandco@gmail.com</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_Ymk7bJ",
+        "collapsible_row_cpi7NC",
+        "collapsible_row_ChYaLn",
+        "collapsible_row_KqLFC8",
+        "collapsible_row_dKihbz",
+        "collapsible_row_K3UBYb",
+        "collapsible_row_THDBEt"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_KMxwBz"
+  ]
+}

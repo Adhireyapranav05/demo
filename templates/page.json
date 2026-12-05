@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_UrfHND": {
+      "type": "rich-text",
+      "blocks": {
+        "caption_D3pzHf": {
+          "type": "caption",
+          "settings": {
+            "caption": "Our Story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_4LWXRE": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Bookmark & Co",
+            "heading_size": "h1"
+          }
+        },
+        "text_cDkqpt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>What began as a simple love for books and art has grown into something we’re deeply proud of.<br/><br/>The Bookmark & Co was born from the belief that even the smallest moments in everyday life deserve their own kind of beauty. Moments we often overlook reading a few pages, planning a day, carrying essentials can feel more meaningful when design and intention come together.<br/><br/>We see ourselves as collectors of stories, of art, and of the quiet details that make life richer. What we create isn’t just meant to be used; it’s meant to be experienced. Something that becomes part of a routine, a habit, a small ritual.<br/><br/>Our designs draw inspiration from artists who have shaped the visual world, blending artistry with everyday function. Whether it’s a tote bag that carries more than just essentials, a Van Gogh calendar that adds character to a workspace, or planners and journals that bring ease and structure to daily life every piece is created to balance usefulness with aesthetic value.<br/><br/>We believe in craftsmanship, intention, and paying attention to details most people miss. Every stitch, every print, every curve is thought through not to overdo, but to do it right.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption_D3pzHf",
+        "heading_4LWXRE",
+        "text_cDkqpt"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 60,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_UrfHND"
+  ]
+}

@@ -1,0 +1,125 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_aeXJWd": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_UKLQed": {
+          "type": "heading",
+          "settings": {
+            "heading": "Corporate Gifting",
+            "heading_size": "h1"
+          }
+        },
+        "text_TCPKDa": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Make Gifting Memorable with  The Bookmark & Co<br/></p>"
+          }
+        },
+        "text_WTwxqN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Looking to delight your clients, employees, or partners with thoughtful, custom-made gifts?</p><p>At The Bookmark & Co, we specialize in aesthetic and personalized stationery and lifestyle products that leave a lasting impression. Fill out the enquiry form below, and we will get in touch to help you create the perfect corporate gifting experience.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UKLQed",
+        "text_TCPKDa",
+        "text_WTwxqN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "176666784026f7d8e3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_64325aa_6rfUtx": {
+          "type": "ai_gen_block_64325aa",
+          "settings": {
+            "heading": "Contact Us",
+            "subtext": "We’d love to know what you have in mind! Fill out this form & let’s build an experience together! 🎁",
+            "button_text": "Submit",
+            "success_message": "Thank you! We'll get back to you shortly.",
+            "first_name_placeholder": "First Name",
+            "email_placeholder": "Email",
+            "phone_placeholder": "Phone Number",
+            "company_placeholder": "Your Company Name",
+            "product_placeholder": "Product Name",
+            "quantity_placeholder": "Quantity Required",
+            "budget_placeholder": "Budget",
+            "delivery_date_placeholder": "Estimated Date of Delivery",
+            "additional_requirements_placeholder": "Additional Requirements",
+            "occasion_placeholder": "Occasion",
+            "form_max_width": 500,
+            "form_padding": 20,
+            "border_radius": 10,
+            "background_color": "#faf9f6",
+            "heading_size": 28,
+            "heading_color": "#121212",
+            "header_spacing": 24,
+            "subtext_size": 14,
+            "subtext_color": "#6b7280",
+            "subtext_spacing": 4,
+            "field_spacing": 12,
+            "input_padding": 14,
+            "input_border_radius": 10,
+            "input_border_width": 1,
+            "input_font_size": 14,
+            "textarea_height": 100,
+            "input_background_color": "#ffffff",
+            "input_text_color": "#121212",
+            "input_border_color": "#121212",
+            "input_focus_border_color": "#121212",
+            "placeholder_color": "#121212",
+            "button_padding": 14,
+            "button_border_radius": 10,
+            "button_font_size": 16,
+            "button_top_spacing": 8,
+            "button_background_color": "#121212",
+            "button_hover_background_color": "#1f2937",
+            "button_text_color": "#fed600",
+            "success_background_color": "#d1fae5",
+            "success_text_color": "#065f46",
+            "error_background_color": "#fee2e2",
+            "error_text_color": "#991b1b"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_64325aa_6rfUtx"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_aeXJWd",
+    "176666784026f7d8e3"
+  ]
+}

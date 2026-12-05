@@ -1,0 +1,576 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_fiefh3": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_N8PyER": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "hxxl"
+          }
+        },
+        "text_z9y4dt": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_N8PyER",
+        "text_z9y4dt"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/website_banner_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "slideshow_LYMzJN": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_VENdAb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/brass_bookmark_web_banner_2.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_RxC3fr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/website_banner_1_copy.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_mFpCW8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/f_12_web_banner.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_JA3EaB": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/website_planner_banner_-Picsart-AiImageEnhancer.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_VENdAb",
+        "slide_RxC3fr",
+        "slide_mFpCW8",
+        "slide_JA3EaB"
+      ],
+      "custom_css": [
+        "/* Hide slideshow dots, arrows & pause button */.slideshow__controls,.slider-counter,.slideshow__autoplay,.slider-button {display: none !important;}"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 3,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "rich_text_EfALkj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_tFFdhP": {
+          "type": "heading",
+          "settings": {
+            "heading": "New Releases",
+            "heading_size": "h1"
+          }
+        },
+        "text_xXTz7E": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_WkeEba": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tFFdhP",
+        "text_xXTz7E",
+        "button_WkeEba"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "featured_collection_new_PLJMpm": {
+      "type": "featured-collection-new",
+      "blocks": {
+        "collection_tab_JxxHGw": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "brass-bookmark",
+            "tab_label": ""
+          }
+        },
+        "collection_tab_WXLbWA": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "bookmarks-1",
+            "tab_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tab_JxxHGw",
+        "collection_tab_WXLbWA"
+      ],
+      "name": "Featured Collection Tabs",
+      "settings": {
+        "title": "",
+        "description": "",
+        "products_to_show": 3,
+        "columns_desktop": 3,
+        "tab_active_bg": "#0a0a0a",
+        "tab_active_color": "#f5c400",
+        "tab_inactive_color": "#0a0a0a",
+        "tab_pill_border": "#f5c400",
+        "btn_bg_color": "#0a0a0a",
+        "btn_text_color": "#f5c400",
+        "btn_border_color": "#0a0a0a",
+        "btn_hover_bg": "#f5c400",
+        "btn_hover_text": "#ffffff",
+        "show_view_all": true,
+        "full_width": false,
+        "view_all_label": "View Collection",
+        "bg_color": "#faf9f6",
+        "columns_mobile": "2",
+        "mobile_carousel": false,
+        "padding_top": 56,
+        "padding_bottom": 72,
+        "padding_horizontal": 20,
+        "card_gap": 16,
+        "show_border": true,
+        "card_radius": 12
+      }
+    },
+    "featured_collection_jtdJUR": {
+      "type": "featured-collection",
+      "name": "Tote Bags ",
+      "settings": {
+        "collection": "tote-bag",
+        "products_to_show": 4,
+        "title": "Tote Bags",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-3",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_WjRMej": {
+      "type": "featured-collection",
+      "name": "2026 Calendars",
+      "settings": {
+        "collection": "2026-calendars",
+        "products_to_show": 3,
+        "title": "2026 Calendars",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_ekwDpE": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_mG6bNM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bookmarks-1"
+          }
+        },
+        "featured_collection_eGB7Ab": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "tote-bag"
+          }
+        },
+        "featured_collection_qJ8Rzf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "calendar"
+          }
+        },
+        "featured_collection_yhnLcC": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "planner"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_mG6bNM",
+        "featured_collection_eGB7Ab",
+        "featured_collection_qJ8Rzf",
+        "featured_collection_yhnLcC"
+      ],
+      "name": "All the collections",
+      "settings": {
+        "title": "All the collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 5,
+        "color_scheme": "scheme-3",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_Nx7te3": {
+      "type": "featured-collection",
+      "name": "Bookmarks",
+      "settings": {
+        "collection": "bookmarks-1",
+        "products_to_show": 2,
+        "title": "Bookmarks",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_W4GaJw": {
+      "type": "featured-collection",
+      "name": "All that you love",
+      "settings": {
+        "collection": "all-that-you-love",
+        "products_to_show": 10,
+        "title": "All that you love",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-3",
+        "image_ratio": "square",
+        "image_shape": "arch",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "rich_text_UpEUqR": {
+      "type": "rich-text",
+      "blocks": {
+        "text_yBkzJU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Philosophy</p>"
+          }
+        },
+        "heading_xgDgX3": {
+          "type": "heading",
+          "settings": {
+            "heading": "At The Bookmark & Co, we believe good things are made with care.",
+            "heading_size": "h1"
+          }
+        },
+        "text_tbRLfn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We value thoughtful work, clear ideas, and doing things the right way  even when it takes a little longer. We don’t believe in rushing or following every trend. Instead, we focus on consistency, quality, and long-term value.  <br/></p><p>For us, making a good impression is important, but making something that lasts matters even more. That’s why everything we stand for is crafted to impress and designed to last.<br/><br/>We believe in keeping things simple, honest, and meaningful creating with purpose and letting quality speak for itself.</p>"
+          }
+        },
+        "text_X6ia9c": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Bookmark & Co<br/>Crafted to impress. Designed to last.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_yBkzJU",
+        "heading_xgDgX3",
+        "text_tbRLfn",
+        "text_X6ia9c"
+      ],
+      "name": "Our Philosophy",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 68,
+        "padding_bottom": 80
+      }
+    },
+    "multicolumn_xRCAaK": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MewWdg": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9686.png",
+            "title": "Monet Calendar",
+            "text": "<p>Soft Impressionist art that brings calm, light, and quiet beauty to your everyday desk.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_mFiDzd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Gemini_Generated_Image_ddlbfuddlbfuddlb_f6657716-72c3-4f11-87a9-54db8d6d0faf.png",
+            "title": "Cat Illustration Tote",
+            "text": "<p>A playful cat illustration paired with minimal design — lightweight, functional, and full of character.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YyQiER": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4dd1e044-26fc-4c8c-a0de-8c342a1a2c61.jpg",
+            "title": "Van Gogh Calendar",
+            "text": "<p>Bold, expressive art that turns your desk  into a space of colour, movement, and inspiration.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_TmxyMq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/black_tote-Picsart-AiImageEnhancer_1.png",
+            "title": "Cat Graphic Tote",
+            "text": "<p>High-contrast illustration on premium canvas — simple, modern, and instantly recognisable.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_neMpYj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/arch-bookmark-starry-night-03_jpg.jpg",
+            "title": "Starry Night",
+            "text": "<p>Van Gogh–inspired craftsmanship that brings timeless art into your reading ritual.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_8R3Cpf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Gemini_Generated_Image_fkhsgffkhsgffkhs_1.png",
+            "title": "Typography Tote",
+            "text": "<p>Clean typography with quiet confidence — functional, reusable, and designed to stand out subtly.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_g7968Y": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/arch-bookmark-creation-of-adam-03_jpg.jpg",
+            "title": "Creation of Adam",
+            "text": "<p>A classic masterpiece reimagined as an elegant, functional bookmark for everyday reading.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JdfECJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/dd96d577-f909-48b0-8ca6-bb099e801578_ab0fdf3e-4530-4065-adbc-a4bc406da7b5.jpg",
+            "title": "Planner",
+            "text": "<p>A distraction-free layout designed for focus, structure, and intentional daily planning.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_MewWdg",
+        "column_mFiDzd",
+        "column_YyQiER",
+        "column_TmxyMq",
+        "column_neMpYj",
+        "column_8R3Cpf",
+        "column_g7968Y",
+        "column_JdfECJ"
+      ],
+      "name": "Art in Action",
+      "settings": {
+        "title": "Art in Action",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "color_scheme": "scheme-3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "image_banner_fiefh3",
+    "slideshow_LYMzJN",
+    "rich_text_EfALkj",
+    "featured_collection_new_PLJMpm",
+    "featured_collection_jtdJUR",
+    "featured_collection_WjRMej",
+    "collection_list_ekwDpE",
+    "featured_collection_Nx7te3",
+    "featured_collection_W4GaJw",
+    "rich_text_UpEUqR",
+    "multicolumn_xRCAaK"
+  ]
+}

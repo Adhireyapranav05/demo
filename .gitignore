@@ -1,0 +1,11 @@
+# Design tooling & working artifacts
+impeccable-main/
+.impeccable/
+
+# Large product upload media (uploaded directly to Shopify Admin)
+New Products/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
