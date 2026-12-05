@@ -15,6 +15,7 @@
         "slide_1": {
           "type": "banner_slide",
           "settings": {
+            "image": "shopify://shop_images/2.png",
             "alt_text": "Let's Talk Journal — Main thoughts, side quests, midnight overthinking",
             "link": "shopify://collections/new-release"
           }
@@ -22,20 +23,23 @@
         "slide_2": {
           "type": "banner_slide",
           "settings": {
+            "image": "shopify://shop_images/1.png",
             "alt_text": "Nimbu Mirchi Book — Too Good to Jinx",
             "link": "shopify://collections/new-release"
           }
         },
-        "slide_3": {
+        "banner_slide_Qywdac": {
           "type": "banner_slide",
           "settings": {
-            "alt_text": "Starry Night Desk Frame — Art That Fits Right In",
-            "link": "shopify://collections/bookmarks-1"
+            "image": "shopify://shop_images/4.png",
+            "alt_text": "The Bookmark & Co featured stationery banner",
+            "link": ""
           }
         },
         "slide_4": {
           "type": "banner_slide",
           "settings": {
+            "image": "shopify://shop_images/3.png",
             "alt_text": "Nimbu Mirchi Notebook — Too Good to Jinx",
             "link": "shopify://collections/new-release"
           }
@@ -44,14 +48,56 @@
       "block_order": [
         "slide_1",
         "slide_2",
-        "slide_3",
+        "banner_slide_Qywdac",
         "slide_4"
       ],
       "settings": {
         "auto_rotate": true,
         "change_slides_speed": 5,
-        "show_text_box": false
+        "show_text_box": false,
+        "heading": "Desk Pieces Worth Keeping",
+        "subheading": "New 2027 Van Gogh calendars, journals, and brass bookmarks",
+        "cta_label": "Shop Now",
+        "cta_link": ""
       }
+    },
+    "editorial_category_trio": {
+      "type": "editorial-category-trio",
+      "blocks": {
+        "cat_notepads": {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#fed801",
+            "label": "Notepads",
+            "title": "Playful A6 Catnote & Desk Pads",
+            "link": "shopify://collections/new-release"
+          }
+        },
+        "cat_notebooks": {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#fed801",
+            "label": "Journals & Notebooks",
+            "title": "Nimbu Mirchi & Let's Talk Editions",
+            "link": "shopify://collections/new-release"
+          }
+        },
+        "cat_frames": {
+          "type": "category_card",
+          "settings": {
+            "frame_color": "#fed801",
+            "label": "Desk Frames & Bookmarks",
+            "title": "Starry Night, The Kiss & Brass Icons",
+            "link": "shopify://collections/bookmarks-1"
+          }
+        }
+      },
+      "block_order": [
+        "cat_notepads",
+        "cat_notebooks",
+        "cat_frames"
+      ],
+      "settings": {}
     },
     "editorial_paper_catalog": {
       "type": "editorial-paper-catalog",
@@ -73,7 +119,7 @@
         "promo_calendar": {
           "type": "promo_tile",
           "settings": {
-            "bg_color": "#FED801",
+            "bg_color": "#fed801",
             "text_color": "#242424",
             "title": "VAN GOGH 2027",
             "subtitle": "Desk calendar & museum art prints",
@@ -84,12 +130,12 @@
         "promo_journal": {
           "type": "promo_tile",
           "settings": {
-            "bg_color": "#E9D6D2",
+            "bg_color": "#e9d6d2",
             "text_color": "#242424",
             "title": "LET'S TALK JOURNAL",
             "subtitle": "Textured A5 covers for daily thoughts",
             "link_label": "Shop Now",
-            "link": "shopify://collections/new-release"
+            "link": "shopify://products/let-s-talk-journal-a5"
           }
         }
       },
@@ -98,50 +144,12 @@
         "promo_journal"
       ],
       "settings": {}
-    },
-    "editorial_category_trio": {
-      "type": "editorial-category-trio",
-      "blocks": {
-        "cat_notepads": {
-          "type": "category_card",
-          "settings": {
-            "frame_color": "#FED801",
-            "label": "Notepads",
-            "title": "Playful A6 Catnote & Desk Pads",
-            "link": "shopify://collections/new-release"
-          }
-        },
-        "cat_notebooks": {
-          "type": "category_card",
-          "settings": {
-            "frame_color": "#FED801",
-            "label": "Journals & Notebooks",
-            "title": "Nimbu Mirchi & Let's Talk Editions",
-            "link": "shopify://collections/new-release"
-          }
-        },
-        "cat_frames": {
-          "type": "category_card",
-          "settings": {
-            "frame_color": "#FED801",
-            "label": "Desk Frames & Bookmarks",
-            "title": "Starry Night, The Kiss & Brass Icons",
-            "link": "shopify://collections/bookmarks-1"
-          }
-        }
-      },
-      "block_order": [
-        "cat_notepads",
-        "cat_notebooks",
-        "cat_frames"
-      ],
-      "settings": {}
     }
   },
   "order": [
     "editorial_hero",
+    "editorial_category_trio",
     "editorial_paper_catalog",
-    "editorial_promo_split",
-    "editorial_category_trio"
+    "editorial_promo_split"
   ]
 }

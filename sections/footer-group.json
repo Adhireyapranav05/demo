@@ -49,53 +49,6 @@
         "padding_bottom": 40
       }
     },
-    "footernew_UEbeXP": {
-      "type": "footernew",
-      "disabled": true,
-      "name": "Footer",
-      "settings": {
-        "newsletter_title": "GET ON THE LIST",
-        "newsletter_desc": "Perks include 5% off your first online order. Be the first to know about new collections, store launches, sales and much more!",
-        "newsletter_placeholder": "Enter your mail",
-        "newsletter_btn": "Submit",
-        "show_elephant_motif": false,
-        "menu_1_title": "",
-        "menu_1": "footer",
-        "menu_2_title": "Quick Links",
-        "menu_2": "",
-        "menu_3_title": "About Us",
-        "menu_3": "",
-        "menu_4_title": "Craft & Care",
-        "menu_4": "",
-        "brand_tagline": "",
-        "contact_email": "hello.thebookmarkandco@gmail.com",
-        "contact_phone": "",
-        "social_label": "Get inspired - followus!",
-        "social_instagram": "https://www.instagram.com/thebookmarkandco/",
-        "social_facebook": "",
-        "social_youtube": "",
-        "social_pinterest": "",
-        "popular_categories": "Brass Bookmark | Bookmarks | 2026 Calendars | Tote Bag | Planner",
-        "store_locations": "",
-        "copyright_suffix": "",
-        "color_offwhite": "#000000",
-        "color_cream": "#000000",
-        "color_indigo": "#f5c400",
-        "color_crimson": "#f5c400",
-        "color_gold": "#fed600",
-        "color_gold_light": "#f5c400",
-        "color_gold_bright": "#f5c400",
-        "color_emerald": "#f5c400",
-        "color_btn_bg": "#f5c400",
-        "color_btn_text": "#f5c400",
-        "color_btn_hover": "#f5c400",
-        "color_text": "#f5c400",
-        "color_muted": "#f5c400",
-        "show_powered_by": false,
-        "copyright_bg": "#f5c400",
-        "copyright_text": "#000000"
-      }
-    },
     "editorial_footer": {
       "type": "editorial-footer",
       "settings": {
@@ -118,7 +71,6 @@
   },
   "order": [
     "footer",
-    "footernew_UEbeXP",
     "editorial_footer"
   ]
 }
