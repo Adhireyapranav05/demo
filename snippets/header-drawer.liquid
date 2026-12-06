@@ -130,6 +130,12 @@
                       </div>
                     </details>
                   {%- else -%}
+                    {%- liquid
+                      assign drawer_label = link.title
+                      if link.handle == 'bulk-orders' or link.url contains 'bulk-orders'
+                        assign drawer_label = 'Book Club'
+                      endif
+                    -%}
                     <a
                       id="HeaderDrawer-{{ link.handle }}"
                       href="{{ link.url }}"
@@ -138,7 +144,7 @@
                         aria-current="page"
                       {% endif %}
                     >
-                      {{ link.title | escape }}
+                      {{ drawer_label | escape }}
                     </a>
                   {%- endif -%}
                 </li>

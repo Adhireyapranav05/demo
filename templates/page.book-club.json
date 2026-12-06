@@ -1,0 +1,72 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "book_club": {
+      "type": "editorial-book-club",
+      "blocks": {
+        "pillar_1": {
+          "type": "pillar",
+          "settings": {
+            "number": "01.",
+            "title": "Silent Reading",
+            "description": "We begin with an hour of uninterrupted reading. Bring your own book, find a comfortable spot, grab a coffee and enjoy some peaceful reading time alongside fellow book lovers.",
+            "accent_color": "#FED801"
+          }
+        },
+        "pillar_2": {
+          "type": "pillar",
+          "settings": {
+            "number": "02.",
+            "title": "Meaningful Conversations",
+            "description": "The second hour is all about connecting. We introduce a different discussion topic at every meetup, giving everyone an opportunity to share thoughts, exchange perspectives and get to know one another.",
+            "accent_color": "#DCCFC1"
+          }
+        },
+        "pillar_3": {
+          "type": "pillar",
+          "settings": {
+            "number": "03.",
+            "title": "Building a Community",
+            "description": "Beyond books, we’re here to create a welcoming space where strangers can become familiar faces, friendships can grow and people can connect over shared interests.",
+            "accent_color": "#E9D6D2"
+          }
+        }
+      },
+      "block_order": [
+        "pillar_1",
+        "pillar_2",
+        "pillar_3"
+      ],
+      "settings": {
+        "heading": "About Our Reading Club",
+        "tagline": "A little less scrolling, a little more reading.",
+        "story_p1": "Our Reading Club by The Bookmark & Co. is an offline reading community based in Chennai, created to bring together people who share a love for books, meaningful conversations and the simple joy of reading.",
+        "story_p2": "We believe reading doesn’t have to be a solitary activity. It’s even better when you get to share the experience with like-minded people, discover different perspectives and make new connections along the way.",
+        "story_p3": "Unlike traditional book clubs, we don’t assign a particular book or restrict ourselves to a specific genre. Everyone is welcome to bring along their favourite book, a current read or simply something they’ve been meaning to read.",
+        "card_title": "Meetup Snapshot",
+        "fact_city": "Chennai (Offline)",
+        "fact_format": "1 hr Silent Reading + 1 hr Chat",
+        "fact_books": "Bring any book you love",
+        "whatsapp_url": "https://chat.whatsapp.com/L3NVKOiWjx74jurakspfuh",
+        "whatsapp_label": "Join Book Club on WhatsApp",
+        "what_we_do_heading": "What We Do",
+        "what_we_do_subtitle": "Our meetups are designed around two simple things: reading and conversations.",
+        "where_heading": "Where We Meet",
+        "where_text": "We host offline reading meetups at cafés and welcoming spaces across Chennai. Each gathering is an opportunity to step away from everyday routines, slow down and spend some quality time with books and people.",
+        "closing_quote": "Come as you are. Bring a book. Leave with a new perspective.",
+        "closing_subtext": "We aren’t just building a reading club. We’re building a community, one page and one conversation at a time."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "book_club"
+  ]
+}

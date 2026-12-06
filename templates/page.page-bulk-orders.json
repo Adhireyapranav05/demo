@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -17,109 +8,65 @@
         "padding_bottom": 28
       }
     },
-    "rich_text_aeXJWd": {
-      "type": "rich-text",
+    "book_club": {
+      "type": "editorial-book-club",
       "blocks": {
-        "heading_UKLQed": {
-          "type": "heading",
+        "pillar_1": {
+          "type": "pillar",
           "settings": {
-            "heading": "Corporate Gifting",
-            "heading_size": "h1"
+            "number": "01.",
+            "title": "Silent Reading",
+            "description": "We begin with an hour of uninterrupted reading. Bring your own book, find a comfortable spot, grab a coffee and enjoy some peaceful reading time alongside fellow book lovers.",
+            "accent_color": "#FED801"
           }
         },
-        "text_TCPKDa": {
-          "type": "text",
+        "pillar_2": {
+          "type": "pillar",
           "settings": {
-            "text": "<p>Make Gifting Memorable with  The Bookmark & Co<br/></p>"
+            "number": "02.",
+            "title": "Meaningful Conversations",
+            "description": "The second hour is all about connecting. We introduce a different discussion topic at every meetup, giving everyone an opportunity to share thoughts, exchange perspectives and get to know one another.",
+            "accent_color": "#DCCFC1"
           }
         },
-        "text_WTwxqN": {
-          "type": "text",
+        "pillar_3": {
+          "type": "pillar",
           "settings": {
-            "text": "<p>Looking to delight your clients, employees, or partners with thoughtful, custom-made gifts?</p><p>At The Bookmark & Co, we specialize in aesthetic and personalized stationery and lifestyle products that leave a lasting impression. Fill out the enquiry form below, and we will get in touch to help you create the perfect corporate gifting experience.</p>"
+            "number": "03.",
+            "title": "Building a Community",
+            "description": "Beyond books, we’re here to create a welcoming space where strangers can become familiar faces, friendships can grow and people can connect over shared interests.",
+            "accent_color": "#E9D6D2"
           }
         }
       },
       "block_order": [
-        "heading_UKLQed",
-        "text_TCPKDa",
-        "text_WTwxqN"
+        "pillar_1",
+        "pillar_2",
+        "pillar_3"
       ],
-      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "heading": "About Our Reading Club",
+        "tagline": "A little less scrolling, a little more reading.",
+        "story_p1": "Our Reading Club by The Bookmark & Co. is an offline reading community based in Chennai, created to bring together people who share a love for books, meaningful conversations and the simple joy of reading.",
+        "story_p2": "We believe reading doesn’t have to be a solitary activity. It’s even better when you get to share the experience with like-minded people, discover different perspectives and make new connections along the way.",
+        "story_p3": "Unlike traditional book clubs, we don’t assign a particular book or restrict ourselves to a specific genre. Everyone is welcome to bring along their favourite book, a current read or simply something they’ve been meaning to read.",
+        "card_title": "Meetup Snapshot",
+        "fact_city": "Chennai (Offline)",
+        "fact_format": "1 hr Silent Reading + 1 hr Chat",
+        "fact_books": "Bring any book you love",
+        "whatsapp_url": "https://chat.whatsapp.com/L3NVKOiWjx74jurakspfuh",
+        "whatsapp_label": "Join Book Club on WhatsApp",
+        "what_we_do_heading": "What We Do",
+        "what_we_do_subtitle": "Our meetups are designed around two simple things: reading and conversations.",
+        "where_heading": "Where We Meet",
+        "where_text": "We host offline reading meetups at cafés and welcoming spaces across Chennai. Each gathering is an opportunity to step away from everyday routines, slow down and spend some quality time with books and people.",
+        "closing_quote": "Come as you are. Bring a book. Leave with a new perspective.",
+        "closing_subtext": "We aren’t just building a reading club. We’re building a community, one page and one conversation at a time."
       }
-    },
-    "176666784026f7d8e3": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_64325aa_6rfUtx": {
-          "type": "ai_gen_block_64325aa",
-          "settings": {
-            "heading": "Contact Us",
-            "subtext": "We’d love to know what you have in mind! Fill out this form & let’s build an experience together! 🎁",
-            "button_text": "Submit",
-            "success_message": "Thank you! We'll get back to you shortly.",
-            "first_name_placeholder": "First Name",
-            "email_placeholder": "Email",
-            "phone_placeholder": "Phone Number",
-            "company_placeholder": "Your Company Name",
-            "product_placeholder": "Product Name",
-            "quantity_placeholder": "Quantity Required",
-            "budget_placeholder": "Budget",
-            "delivery_date_placeholder": "Estimated Date of Delivery",
-            "additional_requirements_placeholder": "Additional Requirements",
-            "occasion_placeholder": "Occasion",
-            "form_max_width": 500,
-            "form_padding": 20,
-            "border_radius": 10,
-            "background_color": "#faf9f6",
-            "heading_size": 28,
-            "heading_color": "#121212",
-            "header_spacing": 24,
-            "subtext_size": 14,
-            "subtext_color": "#6b7280",
-            "subtext_spacing": 4,
-            "field_spacing": 12,
-            "input_padding": 14,
-            "input_border_radius": 10,
-            "input_border_width": 1,
-            "input_font_size": 14,
-            "textarea_height": 100,
-            "input_background_color": "#ffffff",
-            "input_text_color": "#121212",
-            "input_border_color": "#121212",
-            "input_focus_border_color": "#121212",
-            "placeholder_color": "#121212",
-            "button_padding": 14,
-            "button_border_radius": 10,
-            "button_font_size": 16,
-            "button_top_spacing": 8,
-            "button_background_color": "#121212",
-            "button_hover_background_color": "#1f2937",
-            "button_text_color": "#fed600",
-            "success_background_color": "#d1fae5",
-            "success_text_color": "#065f46",
-            "error_background_color": "#fee2e2",
-            "error_text_color": "#991b1b"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_64325aa_6rfUtx"
-      ],
-      "settings": {}
     }
   },
   "order": [
     "main",
-    "rich_text_aeXJWd",
-    "176666784026f7d8e3"
+    "book_club"
   ]
 }

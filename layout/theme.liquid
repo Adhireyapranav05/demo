@@ -328,6 +328,10 @@
     if settings.enable_main_grid
       if template.name == 'index' or template.name == 'product'
         assign tbc_grid_active = true
+      elsif template.name == 'page'
+        if template.suffix == 'book-club' or template.suffix == 'page-bulk-orders'
+          assign tbc_grid_active = true
+        endif
       endif
     endif
   -%}

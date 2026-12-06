@@ -82,6 +82,12 @@
             </details>
           </header-menu>
         {%- else -%}
+          {%- liquid
+            assign nav_label = link.title
+            if link.handle == 'bulk-orders' or link.url contains 'bulk-orders'
+              assign nav_label = 'Book Club'
+            endif
+          -%}
           <a
             id="HeaderMenu-{{ link.handle }}"
             href="{{ link.url }}"
@@ -95,7 +101,7 @@
                 class="header__active-menu-item"
               {% endif %}
             >
-              {{- link.title | escape -}}
+              {{- nav_label | escape -}}
             </span>
           </a>
         {%- endif -%}
