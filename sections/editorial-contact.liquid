@@ -32,12 +32,6 @@
                 </dd>
               </div>
             {%- endif -%}
-            {%- if section.settings.address != blank -%}
-              <div class="tbc-contact__detail">
-                <dt>Studio Address</dt>
-                <dd>{{ section.settings.address | escape }}</dd>
-              </div>
-            {%- endif -%}
             {%- if section.settings.hours != blank -%}
               <div class="tbc-contact__detail">
                 <dt>Studio Hours</dt>
@@ -177,8 +171,7 @@
     {
       "type": "text",
       "id": "address",
-      "default": "No. 8, Masilamani Street, T. Nagar, Chennai - 600017",
-      "label": "Studio address"
+      "label": "Studio address (optional)"
     },
     {
       "type": "text",

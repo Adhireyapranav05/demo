@@ -1,6 +1,6 @@
 <section class="tbc-about" id="EditorialAbout-{{ section.id }}">
   <div class="tbc-about__inner">
-    <div class="tbc-about__hero">
+    <div class="tbc-about__hero tbc-about__hero--single">
       <div class="tbc-about__story-card">
         {%- if section.settings.heading != blank -%}
           <h1 class="tbc-about__heading">{{ section.settings.heading | escape }}</h1>
@@ -16,37 +16,12 @@
           {%- if section.settings.p4 != blank -%}<p>{{ section.settings.p4 | escape }}</p>{%- endif -%}
           {%- if section.settings.p5 != blank -%}<p>{{ section.settings.p5 | escape }}</p>{%- endif -%}
         </div>
-      </div>
 
-      <aside class="tbc-about__snapshot" aria-label="Studio snapshot">
-        <div class="tbc-about__snapshot-bar" aria-hidden="true"></div>
-        <div class="tbc-about__snapshot-body">
-          <h2 class="tbc-about__snapshot-title">{{ section.settings.snapshot_heading | escape }}</h2>
-          <dl class="tbc-about__facts">
-            <div class="tbc-about__fact">
-              <dt>Studio</dt>
-              <dd>{{ section.settings.fact_studio | escape }}</dd>
-            </div>
-            <div class="tbc-about__fact">
-              <dt>Materials</dt>
-              <dd>{{ section.settings.fact_materials | escape }}</dd>
-            </div>
-            <div class="tbc-about__fact">
-              <dt>Philosophy</dt>
-              <dd>{{ section.settings.fact_philosophy | escape }}</dd>
-            </div>
-            <div class="tbc-about__fact">
-              <dt>Delivery</dt>
-              <dd>{{ section.settings.fact_delivery | escape }}</dd>
-            </div>
-          </dl>
-
-          <div class="tbc-about__snapshot-actions">
-            <a href="/collections/all" class="tbc-about__cta">Shop All Stationery</a>
-            <a href="/pages/bulk-orders" class="tbc-about__cta-secondary">Explore Book Club</a>
-          </div>
+        <div class="tbc-about__story-actions">
+          <a href="/collections/all" class="tbc-about__cta">Shop All Stationery</a>
+          <a href="/pages/bulk-orders" class="tbc-about__cta-secondary">Explore Book Club</a>
         </div>
-      </aside>
+      </div>
     </div>
 
     {%- if section.blocks.size > 0 -%}
@@ -208,7 +183,7 @@
     {
       "type": "textarea",
       "id": "visit_text",
-      "default": "No. 8, Masilamani Street, T. Nagar, Chennai - 600017. Reach out for custom corporate gifting, wholesale, or international orders.",
+      "default": "Based in Chennai — reach out for custom corporate gifting, wholesale, or international orders.",
       "label": "Visit text"
     },
     {

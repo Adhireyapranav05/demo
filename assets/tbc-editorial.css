@@ -2424,6 +2424,17 @@ body.tbc-page-grid .tbc-book-club {
   align-items: stretch;
 }
 
+.tbc-about__hero--single {
+  grid-template-columns: 1fr;
+}
+
+.tbc-about__story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 2.6rem;
+}
+
 .tbc-about__story-card {
   background-color: var(--tbc-white);
   border: 1px solid var(--tbc-black);
