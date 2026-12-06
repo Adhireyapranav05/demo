@@ -1,0 +1,144 @@
+{%- comment -%}
+  Fallback Product Details & Specifications populated from the store catalog copy
+  when custom metafields are empty in Shopify Admin.
+{%- endcomment -%}
+{%- liquid
+  assign h = product.handle | downcase
+  assign heading_down = tab_heading | downcase
+  assign is_specs = false
+  if heading_down contains 'spec'
+    assign is_specs = true
+  endif
+-%}
+
+{%- case h -%}
+  {%- when 'van-gogh-calendar-2027', 'van-gogh-calendar-2028', 'van-gogh-desk-calendar-2026' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Artwork:</strong> 12 curated Van Gogh paintings</li>
+        <li><strong>Paper:</strong> 300 GSM board</li>
+        <li><strong>Finish:</strong> Premium textured print finish</li>
+        <li><strong>Design:</strong> 2027 calendar</li>
+        <li><strong>Ideal for:</strong> Work desks, study spaces and gifting</li>
+      </ul>
+    {%- else -%}
+      <p>Bring a little art into every day. Featuring 12 iconic artworks inspired by Vincent van Gogh with art and year mentioned, this calendar adds an artistic touch to your everyday space.</p>
+    {%- endif -%}
+
+  {%- when 'catnote-pad-a6' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Size:</strong> A6</li>
+        <li><strong>Paper:</strong> 100 GSM paper</li>
+        <li><strong>Binding:</strong> Black spiral binding</li>
+        <li><strong>Cover:</strong> Printed cover</li>
+        <li><strong>Ideal for:</strong> Daily notes, reminders and quick lists</li>
+      </ul>
+    {%- else -%}
+      <p>For random thoughts, little reminders and everything in between. Cat's Notes is your everyday companion for putting those thoughts somewhere other than your head.</p>
+    {%- endif -%}
+
+  {%- when 'nimbu-mirchi-book-a5-unruled' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Size:</strong> A5</li>
+        <li><strong>Paper:</strong> 80 GSM NS Maplitho paper</li>
+        <li><strong>Binding:</strong> Soft binding</li>
+        <li><strong>Cover:</strong> 300 GSM board</li>
+        <li><strong>Finish:</strong> Textured lamination, Corner-cut edges for a smooth, rounded finish.</li>
+        <li><strong>Design detail:</strong> Corner-cut finish</li>
+        <li><strong>Layout:</strong> Unruled</li>
+      </ul>
+    {%- else -%}
+      <p>A little protection from nazar, a lot of space for your thoughts. Nimbu Mirchi brings together playful design and everyday functionality, making it perfect for notes, sketches and everything in between.</p>
+    {%- endif -%}
+
+  {%- when 'let-s-talk-journal-a5' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Size:</strong> A5</li>
+        <li><strong>Inner paper:</strong> 80 GSM paper</li>
+        <li><strong>Cover:</strong> 300 GSM board</li>
+        <li><strong>Binding:</strong> Soft binding</li>
+        <li><strong>Finish:</strong> Textured lamination, Corner-cut edges for a smooth, rounded finish.</li>
+        <li><strong>Ideal for:</strong> Journaling, planning, notes and personal reflections</li>
+      </ul>
+    {%- else -%}
+      <p>Some thoughts deserve more than a passing moment. Let's Talk gives you a space to write things down, organise your ideas and make room for new ones.</p>
+    {%- endif -%}
+
+  {%- when 'starry-night-desk-frame' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Frame type:</strong> Tabletop desk frame</li>
+        <li><strong>Design:</strong> Starry Night artwork</li>
+        <li><strong>Finish:</strong> Matte-finish lamination</li>
+        <li><strong>Style:</strong> Minimal black border</li>
+        <li><strong>Ideal for:</strong> Work desks, shelves and gifting</li>
+      </ul>
+    {%- else -%}
+      <p>A little piece of art for your desk. Inspired by the timeless beauty of Van Gogh's Starry Night, this compact frame makes a thoughtful addition to your workspace or bedside table.</p>
+    {%- endif -%}
+
+  {%- when 'kiss-painting-desk-frame' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Frame type:</strong> Tabletop desk frame</li>
+        <li><strong>Design:</strong> The Kiss artwork</li>
+        <li><strong>Finish:</strong> Matte-finish lamination</li>
+        <li><strong>Style:</strong> Minimal black border</li>
+        <li><strong>Ideal for:</strong> Work desks, shelves and gifting</li>
+      </ul>
+    {%- else -%}
+      <p>Art that deserves a spot in your everyday space. Featuring the iconic Kiss artwork, this compact desk frame adds a subtle artistic touch to your workspace, shelf or bedside table.</p>
+    {%- endif -%}
+
+  {%- when 'brass-bookmark-india', 'brass-bookmark-mandela-art', 'brass-bookmark-lotus-bloom' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Material:</strong> Brass</li>
+        <li><strong>Perfect for:</strong> Everyday reading, gifting and collecting.</li>
+      </ul>
+    {%- else -%}
+      <p>A little detail that makes every reading session special. Crafted from brass with a thoughtfully designed finish, these bookmarks add a timeless touch to your favourite reads. Durable, elegant and made for readers who love the little things.</p>
+    {%- endif -%}
+
+  {%- when 'arch-shaped-bookmark-creation-of-adam', 'arch-shaped-bookmark-starry-night' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Material:</strong> Vegan Leather</li>
+        <li><strong>Perfect for:</strong> Everyday reading, gifting and book lovers.</li>
+      </ul>
+    {%- else -%}
+      <p>A stylish companion for every unfinished chapter. Crafted from premium vegan leather, these bookmarks bring together a soft-touch finish, durability and everyday practicality. Lightweight, easy to carry and designed to make your reading moments a little more special.</p>
+    {%- endif -%}
+
+  {%- when 'minimal-typography-canvas-tote-bag' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Design:</strong> Tamil Typography Tote Bag (F1/2)</li>
+        <li><strong>Material:</strong> Everyday canvas carry</li>
+        <li><strong>Ideal for:</strong> Daily errands, books and gifting</li>
+      </ul>
+    {%- else -%}
+      <p>A little less obvious, a lot more expressive. F1/2 is your not-so-subtle way of telling someone exactly how you feel, without spelling it out. For the days when words are unnecessary, but the message isn't.</p>
+    {%- endif -%}
+
+  {%- when 'shocked-cat-tote-bag' -%}
+    {%- if is_specs -%}
+      <ul>
+        <li><strong>Design:</strong> Shocked Cat Tote</li>
+        <li><strong>Material:</strong> Everyday canvas carry</li>
+        <li><strong>Ideal for:</strong> Cat lovers, everyday essentials and gifting</li>
+      </ul>
+    {%- else -%}
+      <p>For the cat people, the cat admirers, and everyone who would rather cancel plans for a cat. This tote bag carries your everyday essentials, along with a little extra personality. Because cats are always a good idea.</p>
+    {%- endif -%}
+
+  {%- else -%}
+    {%- if product.description != blank -%}
+      <p>{{ product.description | strip_html | truncatewords: 45 }}</p>
+    {%- else -%}
+      <p>Crafted by The Bookmark &amp; Co. for everyday reading, desks, and thoughtful gifting.</p>
+    {%- endif -%}
+{%- endcase -%}

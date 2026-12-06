@@ -1327,6 +1327,7 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 .tbc-paper-catalog {
   background-color: var(--tbc-white);
   color: var(--tbc-black);
+  border-top: 2px solid var(--tbc-black);
   padding: clamp(3.6rem, 5vw, 5.6rem) 2rem clamp(2.8rem, 4vw, 4.4rem);
 }
 
@@ -1807,12 +1808,10 @@ main[data-template="product"] .product__description li p {
 main[data-template="product"] .product__accordion.accordion {
   background-color: var(--tbc-white);
   border: 1px solid var(--tbc-black);
-  border-top: 0;
-  margin-top: 0;
+  margin-top: -1px;
 }
 
-main[data-template="product"] .product__accordion.accordion:first-of-type {
-  border-top: 1px solid var(--tbc-black);
+main[data-template="product"] :not(.product__accordion) + .product__accordion.accordion {
   margin-top: 1.6rem;
 }
 

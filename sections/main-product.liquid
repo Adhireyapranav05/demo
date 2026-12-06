@@ -229,7 +229,12 @@
                         {{- 'icon-caret.svg' | inline_asset_content -}}
                       </summary>
                       <div class="accordion__content rte" id="ProductAccordion-{{ block.id }}-{{ section.id }}">
-                        {{ block.settings.content }}
+                        {%- assign tab_content_stripped = block.settings.content | strip -%}
+                        {%- if tab_content_stripped != blank -%}
+                          {{ block.settings.content }}
+                        {%- else -%}
+                          {%- render 'tbc-product-specs', product: product, tab_heading: block.settings.heading -%}
+                        {%- endif -%}
                         {{ block.settings.page.content }}
                       </div>
                     </details>
