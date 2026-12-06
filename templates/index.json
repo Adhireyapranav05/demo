@@ -12,44 +12,44 @@
     "editorial_hero": {
       "type": "editorial-hero",
       "blocks": {
-        "slide_1": {
+        "banner_slide_77yny3": {
           "type": "banner_slide",
           "settings": {
-            "image": "shopify://shop_images/2.png",
-            "alt_text": "Let's Talk Journal — Main thoughts, side quests, midnight overthinking",
-            "link": "shopify://collections/new-release"
-          }
-        },
-        "slide_2": {
-          "type": "banner_slide",
-          "settings": {
-            "image": "shopify://shop_images/1.png",
-            "alt_text": "Nimbu Mirchi Book — Too Good to Jinx",
-            "link": "shopify://collections/new-release"
-          }
-        },
-        "banner_slide_Qywdac": {
-          "type": "banner_slide",
-          "settings": {
-            "image": "shopify://shop_images/4.png",
+            "image": "shopify://shop_images/The_cat_has_plans._Your_to-do_list_does_too._Explore_Cat_Notes.png",
             "alt_text": "The Bookmark & Co featured stationery banner",
             "link": ""
           }
         },
-        "slide_4": {
+        "banner_slide_AmfU3j": {
           "type": "banner_slide",
           "settings": {
-            "image": "shopify://shop_images/3.png",
-            "alt_text": "Nimbu Mirchi Notebook — Too Good to Jinx",
-            "link": "shopify://collections/new-release"
+            "image": "shopify://shop_images/1_223b7f88-fdf2-47e3-aa48-2658059e8120.png",
+            "alt_text": "The Bookmark & Co featured stationery banner",
+            "link": ""
+          }
+        },
+        "banner_slide_NKKR7g": {
+          "type": "banner_slide",
+          "settings": {
+            "image": "shopify://shop_images/2_c500eac6-83da-41a6-9ceb-6ebb90fca0a5.png",
+            "alt_text": "The Bookmark & Co featured stationery banner",
+            "link": ""
+          }
+        },
+        "banner_slide_T6ARQh": {
+          "type": "banner_slide",
+          "settings": {
+            "image": "shopify://shop_images/3_58d031e2-c9a6-443b-8ca0-9b0f694f528d.png",
+            "alt_text": "The Bookmark & Co featured stationery banner",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "slide_1",
-        "slide_2",
-        "banner_slide_Qywdac",
-        "slide_4"
+        "banner_slide_77yny3",
+        "banner_slide_AmfU3j",
+        "banner_slide_NKKR7g",
+        "banner_slide_T6ARQh"
       ],
       "settings": {
         "auto_rotate": true,
@@ -64,38 +64,41 @@
     "editorial_category_trio": {
       "type": "editorial-category-trio",
       "blocks": {
-        "cat_notepads": {
+        "cat_frames": {
           "type": "category_card",
           "settings": {
+            "image": "shopify://shop_images/hf_20260812_104648_1f2fca98-ea21-42b4-9067-018b56c78ba3.png",
             "frame_color": "#fed801",
-            "label": "Notepads",
-            "title": "Playful A6 Catnote & Desk Pads",
-            "link": "shopify://collections/new-release"
+            "label": "Desk Frames & Bookmarks",
+            "title": "Van Gogh's floral and nature paintings",
+            "link": "shopify://collections/calendar"
           }
         },
         "cat_notebooks": {
           "type": "category_card",
           "settings": {
+            "image": "shopify://shop_images/hf_20260828_151911_d543211b-1b83-443a-a044-d9a6d080d304_3.png",
             "frame_color": "#fed801",
             "label": "Journals & Notebooks",
             "title": "Nimbu Mirchi & Let's Talk Editions",
-            "link": "shopify://collections/new-release"
+            "link": "shopify://collections/journals"
           }
         },
-        "cat_frames": {
+        "cat_notepads": {
           "type": "category_card",
           "settings": {
+            "image": "shopify://shop_images/hf_20260828_160144_388fda66-58c6-4bff-a1e6-627ae594a721_2.png",
             "frame_color": "#fed801",
-            "label": "Desk Frames & Bookmarks",
-            "title": "Starry Night, The Kiss & Brass Icons",
-            "link": "shopify://collections/bookmarks-1"
+            "label": "Notepads",
+            "title": "Playful A6 Catnote & Desk Pads",
+            "link": "shopify://collections/notepads"
           }
         }
       },
       "block_order": [
-        "cat_notepads",
+        "cat_frames",
         "cat_notebooks",
-        "cat_frames"
+        "cat_notepads"
       ],
       "settings": {}
     },
@@ -124,7 +127,7 @@
             "title": "VAN GOGH 2027",
             "subtitle": "Desk calendar & museum art prints",
             "link_label": "Shop Now",
-            "link": "shopify://products/van-gogh-calendar-2027"
+            "link": "shopify://products/van-gogh-calendar-2028"
           }
         },
         "promo_journal": {

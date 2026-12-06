@@ -25,7 +25,7 @@
           "type": "text",
           "settings": {
             "heading": "The Bookmark & Co.",
-            "subtext": "<p>Crafted to impress. Designed to last. <br/>Email:hello.thebookmarkandco@gmail.com<br/>Office Address: The Bookmark & Co, No.8, Masilamani Street, T.Nagar, Chennai - 600017<br/>Phone/WhatsApp: +91 - 9444140888<br/></p>"
+            "subtext": "<p>Crafted to impress. Designed to last.&nbsp;<br/>Email:hello.thebookmarkandco@gmail.com<br/>Office Address: The Bookmark & Co, No.8, Masilamani Street, T.Nagar, Chennai - 600017<br/>Phone/WhatsApp: +91 - 9444140888<br/></p>"
           }
         }
       },
@@ -62,7 +62,7 @@
         "address_link_url": "/pages/contact",
         "hours_heading": "Studio & Mail",
         "hours_line_1": "Mon - Sat: 10am - 7pm",
-        "hours_line_2": "Free Shipping Across India",
+        "hours_line_2": "Enjoy 5% Off Your First Order.",
         "email": "hello.thebookmarkandco@gmail.com",
         "newsletter_heading": "Join Our Newsletter",
         "newsletter_placeholder": "Email Address",

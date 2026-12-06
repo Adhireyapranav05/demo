@@ -43,38 +43,38 @@
         "featured_collection_new_release": {
           "type": "featured_collection",
           "settings": {
-            "collection": "new-release"
-          }
-        },
-        "featured_collection_brass": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "brass-bookmark"
+            "collection": "all-products"
           }
         },
         "featured_collection_rnGqtD": {
           "type": "featured_collection",
           "settings": {
-            "collection": "bookmarks-1"
+            "collection": "frames"
+          }
+        },
+        "featured_collection_brass": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "calendar"
           }
         },
         "featured_collection_iERWew": {
           "type": "featured_collection",
           "settings": {
-            "collection": "tote-bag"
+            "collection": "journals"
           }
         },
         "featured_collection_cal_2026": {
           "type": "featured_collection",
           "settings": {
-            "collection": "2026-calendars"
+            "collection": "notepads"
           }
         }
       },
       "block_order": [
         "featured_collection_new_release",
-        "featured_collection_brass",
         "featured_collection_rnGqtD",
+        "featured_collection_brass",
         "featured_collection_iERWew",
         "featured_collection_cal_2026"
       ],
