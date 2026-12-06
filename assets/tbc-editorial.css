@@ -1336,12 +1336,15 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 }
 
 .tbc-paper-catalog__header {
-  max-width: 58rem;
+  max-width: 100%;
   margin-bottom: clamp(2.8rem, 4vw, 4rem);
+  padding-bottom: 2.2rem;
+  border-bottom: 2px solid var(--tbc-black);
 }
 
 .tbc-paper-catalog__heading {
   margin: 0;
+  max-width: 58rem;
   font-family: var(--tbc-font-display);
   font-size: clamp(2.4rem, 2.8vw, 3.3rem);
   font-weight: 400;
@@ -1351,6 +1354,7 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 
 .tbc-paper-catalog__subheading {
   margin: 0.6rem 0 0;
+  max-width: 58rem;
   font-family: var(--tbc-font-display);
   font-size: clamp(1.9rem, 2.2vw, 2.5rem);
   font-weight: 400;
@@ -1375,7 +1379,7 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 
 .tbc-paper-catalog__grid--divided .tbc-paper-card {
   padding: 2.8rem 1.2rem;
-  border-bottom: 1px solid var(--tbc-mist-grey);
+  border-bottom: 1px solid rgba(36, 36, 36, 0.28);
 }
 
 .tbc-paper-card {
@@ -1516,6 +1520,10 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 
   .tbc-paper-catalog__grid--divided .tbc-paper-card {
     padding: 1.4rem 0.6rem;
+  }
+
+  .tbc-paper-catalog__grid--divided[data-mobile-collapsed="true"] .tbc-paper-card:nth-child(n + 3) {
+    border-bottom: 0;
   }
 
   .tbc-paper-card__meta {

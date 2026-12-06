@@ -21,11 +21,15 @@
       </div>
 
       <div class="tbc-footer__col">
-        <h2 class="tbc-footer__heading">{{ section.settings.address_heading | default: 'Address' | escape }}</h2>
+        <h2 class="tbc-footer__heading">{{ section.settings.address_heading | default: 'Bulk Orders' | escape }}</h2>
         <p class="tbc-footer__text">
-          {{ section.settings.address_line_1 | default: 'No. 8, Masilamani Street' | escape }}<br>
-          {{ section.settings.address_line_2 | default: 'T. Nagar, Chennai - 600017' | escape }}<br>
-          {%- if section.settings.phone != blank -%}
+          {{ section.settings.address_line_1 | default: 'Corporate & Event Gifting' | escape }}<br>
+          {{ section.settings.address_line_2 | default: 'Custom stationery & curated hampers' | escape }}<br>
+          {%- if section.settings.address_link_label != blank and section.settings.address_link_url != blank -%}
+            <a href="{{ section.settings.address_link_url }}" class="tbc-footer__link">
+              {{ section.settings.address_link_label | escape }}
+            </a>
+          {%- elsif section.settings.phone != blank -%}
             <a href="tel:{{ section.settings.phone | remove: ' ' | remove: '-' }}" class="tbc-footer__link">
               {{ section.settings.phone | escape }}
             </a>
@@ -179,6 +183,16 @@
       "id": "phone",
       "default": "+91 94441 40888",
       "label": "Phone number"
+    },
+    {
+      "type": "text",
+      "id": "address_link_label",
+      "label": "Column 2 link label (optional)"
+    },
+    {
+      "type": "url",
+      "id": "address_link_url",
+      "label": "Column 2 link URL (optional)"
     },
     {
       "type": "text",
