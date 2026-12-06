@@ -1,0 +1,288 @@
+<section class="tbc-about" id="EditorialAbout-{{ section.id }}">
+  <div class="tbc-about__inner">
+    <div class="tbc-about__hero">
+      <div class="tbc-about__story-card">
+        {%- if section.settings.heading != blank -%}
+          <h1 class="tbc-about__heading">{{ section.settings.heading | escape }}</h1>
+        {%- endif -%}
+        {%- if section.settings.tagline != blank -%}
+          <p class="tbc-about__tagline">{{ section.settings.tagline | escape }}</p>
+        {%- endif -%}
+
+        <div class="tbc-about__story">
+          {%- if section.settings.p1 != blank -%}<p>{{ section.settings.p1 | escape }}</p>{%- endif -%}
+          {%- if section.settings.p2 != blank -%}<p>{{ section.settings.p2 | escape }}</p>{%- endif -%}
+          {%- if section.settings.p3 != blank -%}<p>{{ section.settings.p3 | escape }}</p>{%- endif -%}
+          {%- if section.settings.p4 != blank -%}<p>{{ section.settings.p4 | escape }}</p>{%- endif -%}
+          {%- if section.settings.p5 != blank -%}<p>{{ section.settings.p5 | escape }}</p>{%- endif -%}
+        </div>
+      </div>
+
+      <aside class="tbc-about__snapshot" aria-label="Studio snapshot">
+        <div class="tbc-about__snapshot-bar" aria-hidden="true"></div>
+        <div class="tbc-about__snapshot-body">
+          <h2 class="tbc-about__snapshot-title">{{ section.settings.snapshot_heading | escape }}</h2>
+          <dl class="tbc-about__facts">
+            <div class="tbc-about__fact">
+              <dt>Studio</dt>
+              <dd>{{ section.settings.fact_studio | escape }}</dd>
+            </div>
+            <div class="tbc-about__fact">
+              <dt>Materials</dt>
+              <dd>{{ section.settings.fact_materials | escape }}</dd>
+            </div>
+            <div class="tbc-about__fact">
+              <dt>Philosophy</dt>
+              <dd>{{ section.settings.fact_philosophy | escape }}</dd>
+            </div>
+            <div class="tbc-about__fact">
+              <dt>Delivery</dt>
+              <dd>{{ section.settings.fact_delivery | escape }}</dd>
+            </div>
+          </dl>
+
+          <div class="tbc-about__snapshot-actions">
+            <a href="/collections/all" class="tbc-about__cta">Shop All Stationery</a>
+            <a href="/pages/bulk-orders" class="tbc-about__cta-secondary">Explore Book Club</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="tbc-about__pillars-wrap">
+        <div class="tbc-about__pillars-head">
+          <h2 class="tbc-about__section-title">{{ section.settings.pillars_heading | escape }}</h2>
+          {%- if section.settings.pillars_subtitle != blank -%}
+            <p class="tbc-about__section-subtitle">{{ section.settings.pillars_subtitle | escape }}</p>
+          {%- endif -%}
+        </div>
+
+        <div class="tbc-about__pillars">
+          {%- for block in section.blocks -%}
+            <article
+              class="tbc-about__pillar"
+              style="--tbc-pillar-accent: {{ block.settings.accent_color | default: '#FED801' }};"
+              {{ block.shopify_attributes }}
+            >
+              <div class="tbc-about__pillar-bar" aria-hidden="true"></div>
+              <div class="tbc-about__pillar-body">
+                {%- if block.settings.number != blank -%}
+                  <span class="tbc-about__pillar-num tbc-numeral">{{ block.settings.number | escape }}</span>
+                {%- endif -%}
+                {%- if block.settings.title != blank -%}
+                  <h3 class="tbc-about__pillar-title">{{ block.settings.title | escape }}</h3>
+                {%- endif -%}
+                {%- if block.settings.text != blank -%}
+                  <p class="tbc-about__pillar-text">{{ block.settings.text | escape }}</p>
+                {%- endif -%}
+              </div>
+            </article>
+          {%- endfor -%}
+        </div>
+      </div>
+    {%- endif -%}
+
+    <div class="tbc-about__visit">
+      <div class="tbc-about__visit-info">
+        <h2 class="tbc-about__section-title">{{ section.settings.visit_heading | escape }}</h2>
+        <p class="tbc-about__visit-text">{{ section.settings.visit_text | escape }}</p>
+      </div>
+      <div class="tbc-about__visit-cta-box">
+        <p class="tbc-about__visit-note">{{ section.settings.visit_hours | escape }}</p>
+        <a href="/pages/contact" class="tbc-about__cta tbc-about__cta--dark">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial About",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 3,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "default": "The Bookmark & Co",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "default": "Collectors of stories, art, and quiet everyday details.",
+      "label": "Tagline"
+    },
+    {
+      "type": "textarea",
+      "id": "p1",
+      "default": "What began as a simple love for books and art has grown into something we’re deeply proud of.",
+      "label": "Paragraph 1"
+    },
+    {
+      "type": "textarea",
+      "id": "p2",
+      "default": "The Bookmark & Co was born from the belief that even the smallest moments in everyday life deserve their own kind of beauty. Moments we often overlook — reading a few pages, planning a day, carrying essentials — can feel more meaningful when design and intention come together.",
+      "label": "Paragraph 2"
+    },
+    {
+      "type": "textarea",
+      "id": "p3",
+      "default": "We see ourselves as collectors of stories, of art, and of the quiet details that make life richer. What we create isn’t just meant to be used; it’s meant to be experienced. Something that becomes part of a routine, a habit, a small ritual.",
+      "label": "Paragraph 3"
+    },
+    {
+      "type": "textarea",
+      "id": "p4",
+      "default": "Our designs draw inspiration from artists who have shaped the visual world, blending artistry with everyday function. Whether it’s a tote bag that carries more than just essentials, a Van Gogh calendar that adds character to a workspace, or planners and journals that bring ease and structure to daily life — every piece is created to balance usefulness with aesthetic value.",
+      "label": "Paragraph 4"
+    },
+    {
+      "type": "textarea",
+      "id": "p5",
+      "default": "We believe in craftsmanship, intention, and paying attention to details most people miss. Every stitch, every print, every curve is thought through — not to overdo, but to do it right.",
+      "label": "Paragraph 5"
+    },
+    {
+      "type": "header",
+      "content": "Studio Snapshot"
+    },
+    {
+      "type": "text",
+      "id": "snapshot_heading",
+      "default": "Our Studio",
+      "label": "Snapshot heading"
+    },
+    {
+      "type": "text",
+      "id": "fact_studio",
+      "default": "T. Nagar, Chennai",
+      "label": "Studio location"
+    },
+    {
+      "type": "text",
+      "id": "fact_materials",
+      "default": "300 GSM Board, Brass & Vegan Leather",
+      "label": "Materials"
+    },
+    {
+      "type": "text",
+      "id": "fact_philosophy",
+      "default": "Artistry with everyday function",
+      "label": "Philosophy"
+    },
+    {
+      "type": "text",
+      "id": "fact_delivery",
+      "default": "Same-day packing across India",
+      "label": "Delivery"
+    },
+    {
+      "type": "header",
+      "content": "Craft Pillars"
+    },
+    {
+      "type": "text",
+      "id": "pillars_heading",
+      "default": "Designed to Be Experienced",
+      "label": "Pillars heading"
+    },
+    {
+      "type": "text",
+      "id": "pillars_subtitle",
+      "default": "Three principles behind every calendar, notebook, bookmark, and tote.",
+      "label": "Pillars subtitle"
+    },
+    {
+      "type": "header",
+      "content": "Studio Visit"
+    },
+    {
+      "type": "text",
+      "id": "visit_heading",
+      "default": "Crafted in Chennai",
+      "label": "Visit heading"
+    },
+    {
+      "type": "textarea",
+      "id": "visit_text",
+      "default": "No. 8, Masilamani Street, T. Nagar, Chennai - 600017. Reach out for custom corporate gifting, wholesale, or international orders.",
+      "label": "Visit text"
+    },
+    {
+      "type": "text",
+      "id": "visit_hours",
+      "default": "Mon – Sat: 10am – 7pm · hello.thebookmarkandco@gmail.com",
+      "label": "Hours & contact line"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pillar",
+      "name": "Craft pillar",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "default": "01.",
+          "label": "Number"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "default": "Art-Led Function",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "default": "Calendars, journals, and tote bags inspired by museum artworks and playful original illustration.",
+          "label": "Description"
+        },
+        {
+          "type": "color",
+          "id": "accent_color",
+          "default": "#FED801",
+          "label": "Top accent color"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial About",
+      "blocks": [
+        {
+          "type": "pillar",
+          "settings": {
+            "number": "01.",
+            "title": "Art-Led Everyday Function",
+            "text": "Calendars, journals, and tote bags inspired by museum artworks and playful original illustration.",
+            "accent_color": "#FED801"
+          }
+        },
+        {
+          "type": "pillar",
+          "settings": {
+            "number": "02.",
+            "title": "Tactile Materials",
+            "text": "300 GSM textured cover boards, smooth 80–100 GSM inner paper, engraved brass, and soft vegan leather.",
+            "accent_color": "#DCCFC1"
+          }
+        },
+        {
+          "type": "pillar",
+          "settings": {
+            "number": "03.",
+            "title": "Small Daily Rituals",
+            "text": "Thoughtful desk and reading pieces built to turn everyday planning and reading into a quiet ritual.",
+            "accent_color": "#E9D6D2"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

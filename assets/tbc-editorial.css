@@ -50,10 +50,19 @@ body.tbc-page-grid .tbc-promo-split,
 body.tbc-page-grid .tbc-category-trio,
 body.tbc-page-grid .tbc-paper-catalog,
 body.tbc-page-grid .tbc-footer,
-body.tbc-page-grid main[data-template="product"] .section,
-body.tbc-page-grid main[data-template="product"] .gradient {
-  background-color: transparent;
-  background-image: none;
+body.tbc-page-grid .tbc-about,
+body.tbc-page-grid .tbc-contact,
+body.tbc-page-grid .tbc-book-club,
+body.tbc-page-grid main[data-template="collection"],
+body.tbc-page-grid main[data-template="list-collections"],
+body.tbc-page-grid main .section,
+body.tbc-page-grid main .shopify-section,
+body.tbc-page-grid main .gradient,
+body.tbc-page-grid main .collection-hero,
+body.tbc-page-grid main .collection,
+body.tbc-page-grid main .collection-list-wrapper {
+  background-color: transparent !important;
+  background-image: none !important;
 }
 
 body :focus-visible {
@@ -1246,6 +1255,19 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
   display: block;
 }
 
+.tbc-hero,
+.tbc-hero-slider {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+}
+
+body.overflow-hidden-mobile .tbc-hero-slider__dots,
+body.overflow-hidden-mobile .tbc-hero-slider__arrow {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .tbc-hero-slider__arrow {
   position: absolute;
   top: 50%;
@@ -1309,7 +1331,20 @@ main[data-template="list-collections"] .collection-card-wrapper:hover .card__hea
 }
 
 @media screen and (max-width: 749px) {
-  .tbc-hero-slider__arrow {
+  .tbc-hero,
+.tbc-hero-slider {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+}
+
+body.overflow-hidden-mobile .tbc-hero-slider__dots,
+body.overflow-hidden-mobile .tbc-hero-slider__arrow {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tbc-hero-slider__arrow {
     display: none;
   }
 
@@ -2360,5 +2395,472 @@ body.tbc-page-grid .tbc-book-club {
   .tbc-book-club__cta,
   .tbc-book-club__secondary-cta {
     width: 100%;
+  }
+}
+
+
+/* ==========================================================================
+   Editorial About & Contact Pages
+   ========================================================================== */
+
+.tbc-about,
+.tbc-contact {
+  padding: 4rem 2.4rem 5.6rem;
+}
+
+.tbc-about__inner,
+.tbc-contact__inner {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.tbc-about__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 2.8rem;
+  align-items: stretch;
+}
+
+.tbc-about__story-card {
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-black);
+  padding: 3.6rem 3.8rem;
+}
+
+.tbc-about__heading,
+.tbc-contact__heading {
+  margin: 0 0 1rem;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(2.6rem, 3.4vw, 3.8rem);
+  line-height: 1.16;
+  color: var(--tbc-black);
+}
+
+.tbc-about__tagline {
+  margin: 0 0 2.2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid var(--tbc-mist-grey);
+  font-family: var(--tbc-font-display);
+  font-size: clamp(1.65rem, 1.9vw, 2.05rem);
+  line-height: 1.35;
+  color: var(--tbc-ink-muted);
+}
+
+.tbc-about__story {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.tbc-about__story p {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.55rem;
+  line-height: 1.65;
+  color: var(--tbc-black);
+  max-width: 66ch;
+}
+
+.tbc-about__snapshot {
+  background-color: var(--tbc-paper-grey);
+  border: 1px solid var(--tbc-black);
+  display: flex;
+  flex-direction: column;
+}
+
+.tbc-about__snapshot-bar,
+.tbc-contact__info-bar {
+  height: 0.9rem;
+  background-color: var(--tbc-yellow);
+  border-bottom: 1px solid var(--tbc-black);
+}
+
+.tbc-about__snapshot-body {
+  padding: 2.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 auto;
+  gap: 2.4rem;
+}
+
+.tbc-about__snapshot-title {
+  margin: 0;
+  font-family: var(--tbc-font-display);
+  font-size: 2.1rem;
+  color: var(--tbc-black);
+}
+
+.tbc-about__facts,
+.tbc-contact__details {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.tbc-about__fact,
+.tbc-contact__detail {
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--tbc-mist-grey);
+}
+
+.tbc-about__fact:last-child,
+.tbc-contact__detail:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.tbc-about__fact dt,
+.tbc-contact__detail dt {
+  font-family: var(--tbc-font-body);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tbc-ink-muted);
+  margin-bottom: 0.3rem;
+}
+
+.tbc-about__fact dd,
+.tbc-contact__detail dd {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.52rem;
+  font-weight: 600;
+  color: var(--tbc-black);
+}
+
+.tbc-about__snapshot-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tbc-about__cta,
+.tbc-about__cta-secondary,
+.tbc-contact__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 4.8rem;
+  padding: 1.2rem 2rem;
+  border: 1px solid var(--tbc-black);
+  border-radius: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.42rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tbc-about__cta,
+.tbc-contact__submit {
+  background-color: var(--tbc-yellow);
+  color: var(--tbc-black);
+}
+
+.tbc-about__cta:hover,
+.tbc-about__cta:focus-visible,
+.tbc-contact__submit:hover,
+.tbc-contact__submit:focus-visible {
+  background-color: var(--tbc-black);
+  color: var(--tbc-yellow);
+}
+
+.tbc-about__cta--dark {
+  background-color: var(--tbc-black);
+  color: var(--tbc-yellow);
+}
+
+.tbc-about__cta--dark:hover,
+.tbc-about__cta--dark:focus-visible {
+  background-color: var(--tbc-white);
+  color: var(--tbc-black);
+}
+
+.tbc-about__cta-secondary {
+  background-color: var(--tbc-white);
+  color: var(--tbc-black);
+}
+
+.tbc-about__cta-secondary:hover,
+.tbc-about__cta-secondary:focus-visible {
+  background-color: var(--tbc-mist-grey);
+}
+
+.tbc-about__pillars-head {
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-black);
+  border-bottom: 0;
+  padding: 2.4rem 3.2rem;
+}
+
+.tbc-about__section-title {
+  margin: 0 0 0.6rem;
+  font-family: var(--tbc-font-display);
+  font-size: clamp(2.1rem, 2.5vw, 2.8rem);
+  line-height: 1.2;
+  color: var(--tbc-black);
+}
+
+.tbc-about__section-subtitle {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.55rem;
+  color: var(--tbc-ink-muted);
+}
+
+.tbc-about__pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--tbc-black);
+  background-color: var(--tbc-white);
+}
+
+.tbc-about__pillar {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--tbc-black);
+}
+
+.tbc-about__pillar:last-child {
+  border-right: 0;
+}
+
+.tbc-about__pillar-bar {
+  height: 0.8rem;
+  background-color: var(--tbc-pillar-accent, var(--tbc-yellow));
+  border-bottom: 1px solid var(--tbc-black);
+}
+
+.tbc-about__pillar-body {
+  padding: 2.6rem 2.8rem 3rem;
+}
+
+.tbc-about__pillar-num {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-family: var(--tbc-font-display);
+  font-size: 2.2rem;
+  color: var(--tbc-black);
+}
+
+.tbc-about__pillar-title {
+  margin: 0 0 1rem;
+  font-family: var(--tbc-font-display);
+  font-size: 1.9rem;
+  line-height: 1.3;
+  color: var(--tbc-black);
+}
+
+.tbc-about__pillar-text {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.48rem;
+  line-height: 1.6;
+  color: var(--tbc-black);
+}
+
+.tbc-about__visit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  border: 1px solid var(--tbc-black);
+}
+
+.tbc-about__visit-info {
+  background-color: var(--tbc-white);
+  padding: 3.2rem 3.6rem;
+  border-right: 1px solid var(--tbc-black);
+}
+
+.tbc-about__visit-text {
+  margin: 1rem 0 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.55rem;
+  line-height: 1.6;
+  color: var(--tbc-black);
+}
+
+.tbc-about__visit-cta-box {
+  background-color: var(--tbc-yellow);
+  padding: 3.2rem 3.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.6rem;
+}
+
+.tbc-about__visit-note {
+  margin: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.48rem;
+  font-weight: 600;
+  color: var(--tbc-black);
+}
+
+/* Contact Page */
+.tbc-contact__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 2.8rem;
+  align-items: stretch;
+}
+
+.tbc-contact__info {
+  background-color: var(--tbc-paper-grey);
+  border: 1px solid var(--tbc-black);
+  display: flex;
+  flex-direction: column;
+}
+
+.tbc-contact__info-body {
+  padding: 3.2rem 3.4rem;
+}
+
+.tbc-contact__subtitle {
+  margin: 0 0 2.4rem;
+  font-family: var(--tbc-font-body);
+  font-size: 1.55rem;
+  line-height: 1.6;
+  color: var(--tbc-ink-muted);
+}
+
+.tbc-contact__link {
+  color: var(--tbc-black);
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+.tbc-contact__form-card {
+  background-color: var(--tbc-white);
+  border: 1px solid var(--tbc-black);
+  padding: 3.4rem 3.6rem;
+}
+
+.tbc-contact__form-title {
+  margin: 0 0 2.2rem;
+  font-family: var(--tbc-font-display);
+  font-size: 2.3rem;
+  color: var(--tbc-black);
+}
+
+.tbc-contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.tbc-contact__fields-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
+.tbc-contact__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.tbc-contact__label {
+  font-family: var(--tbc-font-body);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--tbc-black);
+}
+
+.tbc-contact__input {
+  width: 100%;
+  min-height: 4.4rem;
+  padding: 1rem 1.2rem;
+  background-color: var(--tbc-paper-grey);
+  color: var(--tbc-black);
+  border: 1px solid var(--tbc-black);
+  border-radius: 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.5rem;
+}
+
+.tbc-contact__textarea {
+  min-height: 14rem;
+  resize: vertical;
+}
+
+.tbc-contact__submit {
+  width: 100%;
+}
+
+.tbc-contact__status {
+  margin: 0;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid var(--tbc-black);
+  font-family: var(--tbc-font-body);
+  font-size: 1.45rem;
+}
+
+.tbc-contact__status--success {
+  background-color: var(--tbc-yellow);
+  color: var(--tbc-black);
+  font-weight: 600;
+}
+
+.tbc-contact__status--error {
+  background-color: var(--tbc-sakura);
+  color: var(--tbc-black);
+}
+
+@media screen and (max-width: 989px) {
+  .tbc-about__hero,
+  .tbc-about__pillars,
+  .tbc-about__visit,
+  .tbc-contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tbc-about__pillar,
+  .tbc-about__visit-info {
+    border-right: 0;
+    border-bottom: 1px solid var(--tbc-black);
+  }
+
+  .tbc-about__pillar:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .tbc-about,
+  .tbc-contact {
+    padding: 2.2rem 1.4rem 3.6rem;
+  }
+
+  .tbc-about__inner,
+  .tbc-contact__inner {
+    gap: 2.6rem;
+  }
+
+  .tbc-about__story-card,
+  .tbc-about__snapshot-body,
+  .tbc-about__pillars-head,
+  .tbc-about__pillar-body,
+  .tbc-about__visit-info,
+  .tbc-about__visit-cta-box,
+  .tbc-contact__info-body,
+  .tbc-contact__form-card {
+    padding: 2.2rem 1.8rem;
+  }
+
+  .tbc-contact__fields-row {
+    grid-template-columns: 1fr;
   }
 }

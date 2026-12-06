@@ -1,0 +1,219 @@
+<section class="tbc-contact" id="EditorialContact-{{ section.id }}">
+  <div class="tbc-contact__inner">
+    <div class="tbc-contact__grid">
+      <div class="tbc-contact__info">
+        <div class="tbc-contact__info-bar" aria-hidden="true"></div>
+        <div class="tbc-contact__info-body">
+          {%- if section.settings.heading != blank -%}
+            <h1 class="tbc-contact__heading">{{ section.settings.heading | escape }}</h1>
+          {%- endif -%}
+          {%- if section.settings.subtitle != blank -%}
+            <p class="tbc-contact__subtitle">{{ section.settings.subtitle | escape }}</p>
+          {%- endif -%}
+
+          <dl class="tbc-contact__details">
+            {%- if section.settings.email != blank -%}
+              <div class="tbc-contact__detail">
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:{{ section.settings.email | escape }}" class="tbc-contact__link">
+                    {{ section.settings.email | escape }}
+                  </a>
+                </dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.phone != blank -%}
+              <div class="tbc-contact__detail">
+                <dt>Phone / WhatsApp</dt>
+                <dd>
+                  <a href="tel:{{ section.settings.phone | remove: ' ' | remove: '-' }}" class="tbc-contact__link">
+                    {{ section.settings.phone | escape }}
+                  </a>
+                </dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.address != blank -%}
+              <div class="tbc-contact__detail">
+                <dt>Studio Address</dt>
+                <dd>{{ section.settings.address | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.hours != blank -%}
+              <div class="tbc-contact__detail">
+                <dt>Studio Hours</dt>
+                <dd>{{ section.settings.hours | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.instagram_url != blank -%}
+              <div class="tbc-contact__detail">
+                <dt>Instagram DM</dt>
+                <dd>
+                  <a
+                    href="{{ section.settings.instagram_url }}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="tbc-contact__link"
+                  >
+                    {{ section.settings.instagram_label | default: '@thebookmarkandco' | escape }}
+                  </a>
+                </dd>
+              </div>
+            {%- endif -%}
+          </dl>
+        </div>
+      </div>
+
+      <div class="tbc-contact__form-card">
+        <h2 class="tbc-contact__form-title">{{ section.settings.form_heading | escape }}</h2>
+        {%- form 'contact', id: 'TbcContactForm', class: 'tbc-contact__form' -%}
+          {%- if form.posted_successfully? -%}
+            <p class="tbc-contact__status tbc-contact__status--success" tabindex="-1" autofocus>
+              Thank you for reaching out. We have received your message and will reply shortly.
+            </p>
+          {%- elsif form.errors -%}
+            <div class="tbc-contact__status tbc-contact__status--error" role="alert">
+              <p>{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>
+            </div>
+          {%- endif -%}
+
+          <div class="tbc-contact__fields-row">
+            <div class="tbc-contact__field">
+              <label for="TbcContactForm-name" class="tbc-contact__label">Name</label>
+              <input
+                id="TbcContactForm-name"
+                type="text"
+                name="contact[name]"
+                class="tbc-contact__input"
+                autocomplete="name"
+                value="{% if form.name %}{{ form.name }}{% elsif customer %}{{ customer.name }}{% endif %}"
+                placeholder="Your name"
+              >
+            </div>
+
+            <div class="tbc-contact__field">
+              <label for="TbcContactForm-email" class="tbc-contact__label">
+                Email <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="TbcContactForm-email"
+                type="email"
+                name="contact[email]"
+                class="tbc-contact__input"
+                autocomplete="email"
+                spellcheck="false"
+                autocapitalize="off"
+                aria-required="true"
+                required
+                value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+                placeholder="you@example.com"
+              >
+            </div>
+          </div>
+
+          <div class="tbc-contact__field">
+            <label for="TbcContactForm-phone" class="tbc-contact__label">Phone / WhatsApp</label>
+            <input
+              id="TbcContactForm-phone"
+              type="tel"
+              name="contact[phone]"
+              class="tbc-contact__input"
+              autocomplete="tel"
+              pattern="[0-9\-+\s]*"
+              value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}"
+              placeholder="+91 98765 43210"
+            >
+          </div>
+
+          <div class="tbc-contact__field">
+            <label for="TbcContactForm-body" class="tbc-contact__label">Message</label>
+            <textarea
+              id="TbcContactForm-body"
+              name="contact[body]"
+              rows="5"
+              class="tbc-contact__input tbc-contact__textarea"
+              placeholder="Tell us about your order, bulk gifting enquiry, or international shipping request..."
+            >{{- form.body -}}</textarea>
+          </div>
+
+          <button type="submit" class="tbc-contact__submit">
+            {{ section.settings.submit_label | default: 'Send Message' | escape }}
+          </button>
+        {%- endform -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial Contact",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "default": "Contact Us",
+      "label": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "default": "Questions about an order, custom bulk gifting, or international shipping? Write to us and we will get back to you shortly.",
+      "label": "Subtitle"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "default": "hello.thebookmarkandco@gmail.com",
+      "label": "Email"
+    },
+    {
+      "type": "text",
+      "id": "phone",
+      "default": "+91 94441 40888",
+      "label": "Phone / WhatsApp"
+    },
+    {
+      "type": "text",
+      "id": "address",
+      "default": "No. 8, Masilamani Street, T. Nagar, Chennai - 600017",
+      "label": "Studio address"
+    },
+    {
+      "type": "text",
+      "id": "hours",
+      "default": "Mon – Sat: 10am – 7pm",
+      "label": "Studio hours"
+    },
+    {
+      "type": "url",
+      "id": "instagram_url",
+      "label": "Instagram DM URL"
+    },
+    {
+      "type": "text",
+      "id": "instagram_label",
+      "default": "DM @thebookmarkandco",
+      "label": "Instagram DM label"
+    },
+    {
+      "type": "text",
+      "id": "form_heading",
+      "default": "Send a Note",
+      "label": "Form heading"
+    },
+    {
+      "type": "text",
+      "id": "submit_label",
+      "default": "Send Message",
+      "label": "Submit button label"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial Contact"
+    }
+  ]
+}
+{% endschema %}
