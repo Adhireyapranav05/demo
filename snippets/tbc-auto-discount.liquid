@@ -1,0 +1,26 @@
+{%- comment -%}
+  Silently pre-applies the first-order discount code via Shopify's /discount/CODE
+  endpoint so eligible shoppers get it automatically at checkout.
+{%- endcomment -%}
+{%- if settings.enable_first_order_free_shipping and settings.first_order_discount_code != blank -%}
+  {%- assign skip_auto_discount = false -%}
+  {%- if customer and customer.orders_count > 0 -%}
+    {%- assign skip_auto_discount = true -%}
+  {%- endif -%}
+  {%- unless skip_auto_discount -%}
+    <script>
+      (function () {
+        if (window.Shopify && window.Shopify.designMode) return;
+        var code = {{ settings.first_order_discount_code | strip | json }};
+        if (!code) return;
+        try {
+          if (document.cookie.indexOf('discount_code=' + encodeURIComponent(code)) !== -1) return;
+          fetch('/discount/' + encodeURIComponent(code), {
+            method: 'GET',
+            credentials: 'same-origin'
+          }).catch(function () {});
+        } catch (e) {}
+      })();
+    </script>
+  {%- endunless -%}
+{%- endif -%}

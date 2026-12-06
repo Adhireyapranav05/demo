@@ -89,6 +89,11 @@
           class="cart__contents cart-drawer__form"
           method="post"
         >
+          {%- if settings.enable_first_order_free_shipping and settings.first_order_discount_code != blank -%}
+            {%- unless customer and customer.orders_count > 0 -%}
+              <input type="hidden" name="discount" value="{{ settings.first_order_discount_code | strip | escape }}">
+            {%- endunless -%}
+          {%- endif -%}
           <div id="CartDrawer-CartItems" class="drawer__contents js-contents">
             {%- if cart != empty -%}
               <div class="drawer__cart-items-wrapper">
