@@ -55,6 +55,23 @@
     ]
   },
   {
+    "name": "First Order Discount (Auto-Apply)",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_first_order_free_shipping",
+        "default": true,
+        "label": "Auto-apply first-order discount code"
+      },
+      {
+        "type": "text",
+        "id": "first_order_discount_code",
+        "default": "FIRSTORDER",
+        "label": "Discount code to auto-apply"
+      }
+    ]
+  },
+  {
     "name": "t:settings_schema.colors.name",
     "settings": [
       {

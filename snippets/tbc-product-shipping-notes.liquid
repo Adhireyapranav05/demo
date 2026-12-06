@@ -1,14 +1,25 @@
 {%- comment -%}
-  Inline shipping & dispatch notes for product pages.
-  Accepts optional note_1, note_2, note_3 parameters.
+  Inline offer, shipping & dispatch notes for product pages.
+  Accepts optional note_offer, note_1, note_2, note_3 parameters.
 {%- endcomment -%}
 {%- liquid
+  assign offer_note = note_offer | default: 'Enjoy 5% Off Your First Order.'
   assign n1 = note_1 | default: 'Standard shipping price Rs. 80 for all orders below ₹799'
   assign n2 = note_2 | default: 'Free delivery for orders above ₹799'
   assign n3 = note_3 | default: 'Orders placed will be packed on the same day dispatched within 1 business day.'
 -%}
 <div class="tbc-shipping-notes" aria-label="Shipping notes">
   <ul class="tbc-shipping-notes__list" role="list">
+    {%- if settings.enable_first_order_free_shipping and offer_note != blank -%}
+      <li class="tbc-shipping-notes__item tbc-shipping-notes__item--highlight">
+        <span class="tbc-shipping-notes__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M10 3.5l1.9 3.8 4.2.6-3 2.9.7 4.2L10 13l-3.8 2 .7-4.2-3-2.9 4.2-.6L10 3.5z" />
+          </svg>
+        </span>
+        <span>{{ offer_note | escape }}</span>
+      </li>
+    {%- endif -%}
     {%- if n1 != blank -%}
       <li class="tbc-shipping-notes__item">
         <span class="tbc-shipping-notes__icon" aria-hidden="true">
