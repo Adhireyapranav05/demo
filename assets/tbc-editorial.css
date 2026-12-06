@@ -2505,6 +2505,14 @@ body.tbc-page-grid .tbc-book-club {
   color: var(--tbc-black);
 }
 
+.tbc-about__snapshot-sub {
+  margin: 0.6rem 0 0;
+  font-family: var(--tbc-font-body);
+  font-size: 1.45rem;
+  line-height: 1.45;
+  color: var(--tbc-ink-muted);
+}
+
 .tbc-about__facts,
 .tbc-contact__details {
   margin: 0;

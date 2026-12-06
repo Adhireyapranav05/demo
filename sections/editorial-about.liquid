@@ -1,6 +1,6 @@
 <section class="tbc-about" id="EditorialAbout-{{ section.id }}">
   <div class="tbc-about__inner">
-    <div class="tbc-about__hero tbc-about__hero--single">
+    <div class="tbc-about__hero">
       <div class="tbc-about__story-card">
         {%- if section.settings.heading != blank -%}
           <h1 class="tbc-about__heading">{{ section.settings.heading | escape }}</h1>
@@ -16,12 +16,56 @@
           {%- if section.settings.p4 != blank -%}<p>{{ section.settings.p4 | escape }}</p>{%- endif -%}
           {%- if section.settings.p5 != blank -%}<p>{{ section.settings.p5 | escape }}</p>{%- endif -%}
         </div>
-
-        <div class="tbc-about__story-actions">
-          <a href="/collections/all" class="tbc-about__cta">Shop All Stationery</a>
-          <a href="/pages/bulk-orders" class="tbc-about__cta-secondary">Explore Book Club</a>
-        </div>
       </div>
+
+      <aside class="tbc-about__snapshot" aria-label="Why Us">
+        <div class="tbc-about__snapshot-bar" aria-hidden="true"></div>
+        <div class="tbc-about__snapshot-body">
+          <div>
+            <h2 class="tbc-about__snapshot-title">{{ section.settings.snapshot_heading | escape }}</h2>
+            {%- if section.settings.snapshot_subheading != blank -%}
+              <p class="tbc-about__snapshot-sub">{{ section.settings.snapshot_subheading | escape }}</p>
+            {%- endif -%}
+          </div>
+          <dl class="tbc-about__facts">
+            {%- if section.settings.why_1_title != blank -%}
+              <div class="tbc-about__fact">
+                <dt>{{ section.settings.why_1_title | escape }}</dt>
+                <dd>{{ section.settings.why_1_text | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.why_2_title != blank -%}
+              <div class="tbc-about__fact">
+                <dt>{{ section.settings.why_2_title | escape }}</dt>
+                <dd>{{ section.settings.why_2_text | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.why_3_title != blank -%}
+              <div class="tbc-about__fact">
+                <dt>{{ section.settings.why_3_title | escape }}</dt>
+                <dd>{{ section.settings.why_3_text | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.why_4_title != blank -%}
+              <div class="tbc-about__fact">
+                <dt>{{ section.settings.why_4_title | escape }}</dt>
+                <dd>{{ section.settings.why_4_text | escape }}</dd>
+              </div>
+            {%- endif -%}
+            {%- if section.settings.why_5_title != blank -%}
+              <div class="tbc-about__fact">
+                <dt>{{ section.settings.why_5_title | escape }}</dt>
+                <dd>{{ section.settings.why_5_text | escape }}</dd>
+              </div>
+            {%- endif -%}
+          </dl>
+
+          <div class="tbc-about__snapshot-actions">
+            <a href="/collections/all" class="tbc-about__cta">Shop All Stationery</a>
+            <a href="/pages/bulk-orders" class="tbc-about__cta-secondary">Explore Book Club</a>
+          </div>
+        </div>
+      </aside>
     </div>
 
     {%- if section.blocks.size > 0 -%}
@@ -122,37 +166,79 @@
     },
     {
       "type": "header",
-      "content": "Studio Snapshot"
+      "content": "Why Us Card"
     },
     {
       "type": "text",
       "id": "snapshot_heading",
-      "default": "Our Studio",
-      "label": "Snapshot heading"
+      "default": "WHY US?",
+      "label": "Sidebar heading"
     },
     {
       "type": "text",
-      "id": "fact_studio",
-      "default": "T. Nagar, Chennai",
-      "label": "Studio location"
+      "id": "snapshot_subheading",
+      "default": "Because the little things deserve a little more thought.",
+      "label": "Sidebar subheading"
     },
     {
       "type": "text",
-      "id": "fact_materials",
-      "default": "300 GSM Board, Brass & Vegan Leather",
-      "label": "Materials"
+      "id": "why_1_title",
+      "default": "01. Designed In-House",
+      "label": "Point 1 heading"
+    },
+    {
+      "type": "textarea",
+      "id": "why_1_text",
+      "default": "Original designs, thoughtful details and products with a personality of their own.",
+      "label": "Point 1 text"
     },
     {
       "type": "text",
-      "id": "fact_philosophy",
-      "default": "Artistry with everyday function",
-      "label": "Philosophy"
+      "id": "why_2_title",
+      "default": "02. Quality That Lasts",
+      "label": "Point 2 heading"
+    },
+    {
+      "type": "textarea",
+      "id": "why_2_text",
+      "default": "From paper choices to finishing touches, we pay attention to the details that matter.",
+      "label": "Point 2 text"
     },
     {
       "type": "text",
-      "id": "fact_delivery",
-      "default": "Same-day packing across India",
-      "label": "Delivery"
+      "id": "why_3_title",
+      "default": "03. More Than Just Stationery",
+      "label": "Point 3 heading"
+    },
+    {
+      "type": "textarea",
+      "id": "why_3_text",
+      "default": "Discover art, everyday essentials and little keepsakes that make ordinary moments special.",
+      "label": "Point 3 text"
+    },
+    {
+      "type": "text",
+      "id": "why_4_title",
+      "default": "04. Made for Gifting",
+      "label": "Point 4 heading"
+    },
+    {
+      "type": "textarea",
+      "id": "why_4_text",
+      "default": "Thoughtful finds that are just as lovely to gift as they are to keep.",
+      "label": "Point 4 text"
+    },
+    {
+      "type": "text",
+      "id": "why_5_title",
+      "default": "05. A Personal Touch",
+      "label": "Point 5 heading"
+    },
+    {
+      "type": "textarea",
+      "id": "why_5_text",
+      "default": "Every order is packed with care, because the experience matters just as much as the product.",
+      "label": "Point 5 text"
     },
     {
       "type": "header",
