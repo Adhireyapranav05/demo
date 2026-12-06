@@ -1,0 +1,126 @@
+<section class="tbc-product-promises" id="ProductPromises-{{ section.id }}">
+  {%- if section.settings.banner_text != blank -%}
+    <div class="tbc-product-promises__banner">
+      <div class="tbc-product-promises__banner-inner">
+        <p class="tbc-product-promises__banner-text">{{ section.settings.banner_text | escape }}</p>
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if section.blocks.size > 0 -%}
+    <div class="tbc-product-promises__band">
+      <div class="tbc-product-promises__grid">
+        {%- for block in section.blocks -%}
+          <div class="tbc-product-promise" {{ block.shopify_attributes }}>
+            <div class="tbc-product-promise__icon" aria-hidden="true">
+              {%- case block.settings.icon -%}
+                {%- when 'truck' -%}
+                  <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="2" y="7" width="15" height="12" />
+                    <path d="M17 11h5l4 4v4h-9v-8z" />
+                    <circle cx="7.5" cy="21" r="2.2" />
+                    <circle cx="21.5" cy="21" r="2.2" />
+                  </svg>
+                {%- when 'clock' -%}
+                  <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="14" cy="14" r="10" />
+                    <path d="M14 8.5V14l4 2.5" />
+                  </svg>
+                {%- else -%}
+                  <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 12c0-4.4 4-8 9-8s9 3.6 9 8-4 8-9 8c-1.5 0-3-.3-4.3-.9L5 21l1.2-3.8C5.4 15.7 5 13.9 5 12z" />
+                    <path d="M10.5 12h7M10.5 15h4.5" />
+                  </svg>
+              {%- endcase -%}
+            </div>
+            {%- if block.settings.title != blank -%}
+              <h2 class="tbc-product-promise__title">{{ block.settings.title | escape }}</h2>
+            {%- endif -%}
+            {%- if block.settings.text != blank -%}
+              <p class="tbc-product-promise__text">{{ block.settings.text | escape }}</p>
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Product Promise Strip",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 3,
+  "settings": [
+    {
+      "type": "text",
+      "id": "banner_text",
+      "default": "Crafted in Chennai · Packed Same Day · Free Delivery Above ₹799",
+      "label": "Promise bar text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "promise",
+      "name": "Promise column",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "options": [
+            { "value": "clock", "label": "Same-day dispatch" },
+            { "value": "truck", "label": "Shipping & delivery" },
+            { "value": "message", "label": "WhatsApp tracking" }
+          ],
+          "default": "clock",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "default": "Same-Day Packing",
+          "label": "Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "default": "Orders placed will be packed on the same day and dispatched within 1 business day.",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Promise Strip",
+      "blocks": [
+        {
+          "type": "promise",
+          "settings": {
+            "icon": "clock",
+            "title": "Same-Day Packing",
+            "text": "Orders placed will be packed on the same day and dispatched within 1 business day."
+          }
+        },
+        {
+          "type": "promise",
+          "settings": {
+            "icon": "truck",
+            "title": "Free Delivery Above ₹799",
+            "text": "Standard shipping Rs. 80 for orders below ₹799. Free delivery on orders above ₹799."
+          }
+        },
+        {
+          "type": "promise",
+          "settings": {
+            "icon": "message",
+            "title": "WhatsApp Tracking",
+            "text": "Tracking details are shared via WhatsApp. Domestic delivery takes 4–5 business days."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

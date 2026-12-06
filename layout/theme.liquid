@@ -323,8 +323,17 @@
     </script>
   </head>
 
+  {%- liquid
+    assign tbc_grid_active = false
+    if settings.enable_main_grid
+      if template.name == 'index' or template.name == 'product'
+        assign tbc_grid_active = true
+      endif
+    endif
+  -%}
+
   <body
-    class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}{% if settings.enable_main_grid and template.name == 'index' %} tbc-page-grid{% endif %}"
+    class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}{% if tbc_grid_active %} tbc-page-grid{% endif %}"
     style="--tbc-grid-opacity: {{ settings.main_grid_opacity | default: 60 | divided_by: 100.0 }};"
   >
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">

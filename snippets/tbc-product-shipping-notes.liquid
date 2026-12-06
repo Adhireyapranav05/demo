@@ -1,0 +1,47 @@
+{%- comment -%}
+  Inline shipping & dispatch notes for product pages.
+  Accepts optional note_1, note_2, note_3 parameters.
+{%- endcomment -%}
+{%- liquid
+  assign n1 = note_1 | default: 'Standard shipping price Rs. 80 for all orders below ₹799'
+  assign n2 = note_2 | default: 'Free delivery for orders above ₹799'
+  assign n3 = note_3 | default: 'Orders placed will be packed on the same day dispatched within 1 business day.'
+-%}
+<div class="tbc-shipping-notes" aria-label="Shipping notes">
+  <ul class="tbc-shipping-notes__list" role="list">
+    {%- if n1 != blank -%}
+      <li class="tbc-shipping-notes__item">
+        <span class="tbc-shipping-notes__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="5" width="11" height="9" />
+            <path d="M13 8h3.2l1.8 2.4V14h-5V8z" />
+            <circle cx="5.5" cy="15.5" r="1.5" />
+            <circle cx="15" cy="15.5" r="1.5" />
+          </svg>
+        </span>
+        <span>{{ n1 | escape }}</span>
+      </li>
+    {%- endif -%}
+    {%- if n2 != blank -%}
+      <li class="tbc-shipping-notes__item tbc-shipping-notes__item--highlight">
+        <span class="tbc-shipping-notes__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 10.5l4 4 8-9" />
+          </svg>
+        </span>
+        <span>{{ n2 | escape }}</span>
+      </li>
+    {%- endif -%}
+    {%- if n3 != blank -%}
+      <li class="tbc-shipping-notes__item">
+        <span class="tbc-shipping-notes__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="10" cy="10" r="7" />
+            <path d="M10 6v4l2.8 1.6" />
+          </svg>
+        </span>
+        <span>{{ n3 | escape }}</span>
+      </li>
+    {%- endif -%}
+  </ul>
+</div>

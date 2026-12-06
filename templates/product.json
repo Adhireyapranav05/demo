@@ -34,27 +34,42 @@
             "swatch_shape": "circle"
           }
         },
-        "buy_buttons_H6f3xa": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": true
-          }
-        },
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
         },
-        "icon_with_text_Y9iU36": {
-          "type": "icon-with-text",
+        "buy_buttons_H6f3xa": {
+          "type": "buy_buttons",
           "settings": {
-            "layout": "horizontal",
-            "icon_1": "heart",
-            "heading_1": "Heading",
-            "icon_2": "return",
-            "heading_2": "Heading",
-            "icon_3": "truck",
-            "heading_3": "Heading"
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "shipping_notes": {
+          "type": "shipping_notes",
+          "settings": {
+            "note_1": "Standard shipping price Rs. 80 for all orders below ₹799",
+            "note_2": "Free delivery for orders above ₹799",
+            "note_3": "Orders placed will be packed on the same day dispatched within 1 business day."
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "collapsible_tab_NFietT": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "icon": "truck",
+            "content": "<ul><li>Please enter your WhatsApp number correctly and double-check it before placing your order. Your tracking details will be shared via WhatsApp.</li><li>Orders placed will be packed on the same day and dispatched the following day.</li><li>Once dispatched, domestic orders typically take 4–5 business days to arrive.</li><li>For international shipping, please <a href=\"https://ig.me/m/thebookmarkandco\" target=\"_blank\" rel=\"noopener noreferrer\">DM us</a> before placing your order to find the best available shipping option and rates.</li></ul><p>Thank you for shopping with The Bookmark &amp; Co</p>",
+            "page": ""
           }
         },
         "collapsible_tab_k7QcbK": {
@@ -74,21 +89,6 @@
             "content": "{{ product.metafields.custom.specifications | metafield_tag }}",
             "page": ""
           }
-        },
-        "collapsible_tab_NFietT": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Delivery Time & Returns",
-            "icon": "none",
-            "content": "{{ product.metafields.custom.delivery_returns | metafield_tag }}",
-            "page": ""
-          }
-        },
-        "share": {
-          "type": "share",
-          "settings": {
-            "share_label": "Share"
-          }
         }
       },
       "block_order": [
@@ -96,13 +96,14 @@
         "title",
         "price",
         "variant_picker",
-        "buy_buttons_H6f3xa",
         "quantity_selector",
-        "icon_with_text_Y9iU36",
-        "collapsible_tab_k7QcbK",
-        "collapsible_tab_F7iJre",
+        "buy_buttons_H6f3xa",
+        "shipping_notes",
+        "description",
+        "share",
         "collapsible_tab_NFietT",
-        "share"
+        "collapsible_tab_k7QcbK",
+        "collapsible_tab_F7iJre"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -110,14 +111,51 @@
         "media_size": "medium",
         "constrain_to_viewport": true,
         "media_fit": "contain",
-        "gallery_layout": "stacked",
-        "mobile_thumbnails": "hide",
+        "gallery_layout": "thumbnail",
+        "mobile_thumbnails": "show",
         "media_position": "left",
         "image_zoom": "lightbox",
         "hide_variants": true,
         "enable_video_looping": false,
-        "padding_top": 100,
-        "padding_bottom": 100
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "product_promises": {
+      "type": "editorial-product-promises",
+      "blocks": {
+        "promise_pack": {
+          "type": "promise",
+          "settings": {
+            "icon": "clock",
+            "title": "Same-Day Packing",
+            "text": "Orders placed will be packed on the same day and dispatched within 1 business day."
+          }
+        },
+        "promise_shipping": {
+          "type": "promise",
+          "settings": {
+            "icon": "truck",
+            "title": "Free Delivery Above ₹799",
+            "text": "Standard shipping Rs. 80 for orders below ₹799. Free delivery on orders above ₹799."
+          }
+        },
+        "promise_tracking": {
+          "type": "promise",
+          "settings": {
+            "icon": "message",
+            "title": "WhatsApp Tracking",
+            "text": "Tracking details are shared via WhatsApp. Domestic orders arrive in 4–5 business days."
+          }
+        }
+      },
+      "block_order": [
+        "promise_pack",
+        "promise_shipping",
+        "promise_tracking"
+      ],
+      "settings": {
+        "banner_text": "Crafted in Chennai · Packed Same Day · Free Delivery Above ₹799"
       }
     },
     "related-products": {
@@ -134,8 +172,8 @@
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
-        "padding_top": 36,
-        "padding_bottom": 28
+        "padding_top": 40,
+        "padding_bottom": 48
       }
     },
     "1766827915bb572474": {
@@ -145,6 +183,7 @@
   },
   "order": [
     "main",
+    "product_promises",
     "related-products",
     "1766827915bb572474"
   ]

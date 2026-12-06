@@ -210,6 +210,12 @@
                   </p>
                 {%- when 'custom_liquid' -%}
                   {{ block.settings.custom_liquid }}
+                {%- when 'shipping_notes' -%}
+                  {%- render 'tbc-product-shipping-notes',
+                    note_1: block.settings.note_1,
+                    note_2: block.settings.note_2,
+                    note_3: block.settings.note_3
+                  -%}
                 {%- when 'collapsible_tab' -%}
                   <div class="product__accordion accordion quick-add-hidden" {{ block.shopify_attributes }}>
                     <details id="Details-{{ block.id }}-{{ section.id }}">
@@ -974,6 +980,31 @@
           "id": "custom_liquid",
           "label": "t:sections.custom-liquid.settings.custom_liquid.label",
           "info": "t:sections.custom-liquid.settings.custom_liquid.info"
+        }
+      ]
+    },
+    {
+      "type": "shipping_notes",
+      "name": "Shipping notes",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "note_1",
+          "default": "Standard shipping price Rs. 80 for all orders below ₹799",
+          "label": "Note 1 (Standard shipping)"
+        },
+        {
+          "type": "text",
+          "id": "note_2",
+          "default": "Free delivery for orders above ₹799",
+          "label": "Note 2 (Free delivery)"
+        },
+        {
+          "type": "text",
+          "id": "note_3",
+          "default": "Orders placed will be packed on the same day dispatched within 1 business day.",
+          "label": "Note 3 (Dispatch)"
         }
       ]
     },
