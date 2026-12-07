@@ -57,7 +57,7 @@ body.tbc-page-grid main[data-template="collection"],
 body.tbc-page-grid main[data-template="list-collections"],
 body.tbc-page-grid main .section,
 body.tbc-page-grid main .shopify-section,
-body.tbc-page-grid main .gradient,
+body.tbc-page-grid main .gradient:not(.mobile-facets__inner):not(.mobile-facets__submenu):not(.mobile-facets__header):not(.mobile-facets__footer),
 body.tbc-page-grid main .collection-hero,
 body.tbc-page-grid main .collection,
 body.tbc-page-grid main .collection-list-wrapper {
@@ -2882,4 +2882,65 @@ body.tbc-page-grid .tbc-book-club {
   .tbc-contact__fields-row {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* ==========================================================================
+   Collection Filter Drawer Fix (Desktop & Mobile)
+   ========================================================================== */
+
+.mobile-facets {
+  z-index: 9999 !important;
+}
+
+.mobile-facets__inner,
+.mobile-facets__main,
+.mobile-facets__submenu,
+.mobile-facets__header,
+.mobile-facets__footer {
+  background-color: var(--tbc-white) !important;
+  background-image: none !important;
+  color: var(--tbc-black);
+}
+
+.mobile-facets__inner {
+  border-left: 1px solid var(--tbc-black) !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.mobile-facets__header {
+  border-bottom: 1px solid var(--tbc-black);
+  padding: 1.4rem 2.2rem;
+}
+
+.mobile-facets__heading {
+  font-family: var(--tbc-font-display);
+  font-size: 2rem;
+  color: var(--tbc-black);
+}
+
+.mobile-facets__footer {
+  border-top: 1px solid var(--tbc-black);
+  padding: 1.4rem 2rem;
+  z-index: 5;
+}
+
+.mobile-facets__footer .button--primary {
+  background-color: var(--tbc-yellow);
+  color: var(--tbc-black);
+  border: 1px solid var(--tbc-black);
+  border-radius: 0;
+  font-weight: 700;
+}
+
+.mobile-facets__footer .button--primary:hover {
+  background-color: var(--tbc-black);
+  color: var(--tbc-yellow);
+}
+
+.mobile-facets__clear {
+  color: var(--tbc-black);
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
 }
